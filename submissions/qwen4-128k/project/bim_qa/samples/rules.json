@@ -1,0 +1,32 @@
+{
+  "required_fields": ["ElementID", "Category", "Family", "Type", "Level", "FireRating", "AssetID", "Material"],
+  "category_rules": {
+    "Wall": {
+      "required_fields": ["FireRating", "Material"],
+      "valid_fire_ratings": ["1-hour", "2-hour", "4-hour"]
+    },
+    "Door": {
+      "required_fields": ["FireRating"],
+      "valid_fire_ratings": ["20-minute", "45-minute", "1-hour"]
+    },
+    "Window": {
+      "required_fields": [],
+      "valid_fire_ratings": []
+    },
+    "Beam": {
+      "required_fields": ["Material"],
+      "valid_fire_ratings": []
+    },
+    "Column": {
+      "required_fields": ["Material"],
+      "valid_fire_ratings": []
+    }
+  },
+  "severity_levels": {
+    "missing_required_field": "Critical",
+    "invalid_fire_rating": "Critical",
+    "invalid_level": "Critical",
+    "duplicate_element_id": "Critical",
+    "duplicate_asset_id": "Critical"
+  }
+}

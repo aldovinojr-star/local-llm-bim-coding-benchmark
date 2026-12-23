@@ -40,5 +40,11 @@
   "notes": [
     "Log interval 11m35s; OpenCode duration 16m19s. Capture is not guaranteed complete.",
     "CLI syntax error and incomplete rule behavior remain in original."
-  ]
+  ],
+  "max_observed_combined_tokens": 50082,
+  "max_observed_single_output_tokens": 16384,
+  "captured_interval_seconds": 695,
+  "peak_memory_bytes": null,
+  "peak_swap_bytes": null,
+  "log_coverage": "partial or unconfirmed"
 }

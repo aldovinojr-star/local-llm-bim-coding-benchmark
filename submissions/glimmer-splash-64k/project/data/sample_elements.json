@@ -1,0 +1,122 @@
+[
+  {
+    "ElementID": "E-001",
+    "Category": "Walls",
+    "Family": "Basic Wall",
+    "Type": "Interior - 150mm",
+    "Level": "L1",
+    "FireRating": "60 min",
+    "AssetID": "A-001",
+    "Material": "Concrete"
+  },
+  {
+    "ElementID": "E-002",
+    "Category": "Doors",
+    "Family": "Single Flush",
+    "Type": "Fire Door 900x2100",
+    "Level": "L1",
+    "FireRating": "60 min",
+    "AssetID": "A-002",
+    "Material": "Steel"
+  },
+  {
+    "ElementID": "E-003",
+    "Category": "Windows",
+    "Family": "Fixed Window",
+    "Type": "Aluminium 1200x1500",
+    "Level": "L2",
+    "FireRating": "None",
+    "AssetID": "A-003",
+    "Material": "Aluminium"
+  },
+  {
+    "ElementID": "E-004",
+    "Category": "Floors",
+    "Family": "Concrete Slab",
+    "Type": "150mm Reinforced",
+    "Level": "L2",
+    "FireRating": "90 min",
+    "AssetID": "A-004",
+    "Material": "Concrete"
+  },
+  {
+    "ElementID": "E-005",
+    "Category": "Walls",
+    "Family": "Basic Wall",
+    "Type": "Exterior - 300mm",
+    "Level": "L9",
+    "FireRating": "60 min",
+    "AssetID": "A-005",
+    "Material": "Brick"
+  },
+  {
+    "ElementID": "E-006",
+    "Category": "Doors",
+    "Family": "Single Flush",
+    "Type": "Standard 900x2100",
+    "Level": "L1",
+    "FireRating": "45 min",
+    "AssetID": "A-006",
+    "Material": "Wood"
+  },
+  {
+    "ElementID": "E-007",
+    "Category": "Columns",
+    "Family": "Concrete Column",
+    "Type": "300x300",
+    "Level": "L1",
+    "FireRating": "None",
+    "AssetID": "A-007",
+    "Material": "Concrete"
+  },
+  {
+    "ElementID": "E-008",
+    "Category": "Beams",
+    "Family": "Steel Beam",
+    "Type": "UB 610x229",
+    "Level": "",
+    "FireRating": "None",
+    "AssetID": "A-008",
+    "Material": "Steel"
+  },
+  {
+    "ElementID": "E-009",
+    "Category": "Windows",
+    "Family": "Fixed Window",
+    "Type": "Aluminium 1200x1500",
+    "Level": "L1",
+    "FireRating": "None",
+    "AssetID": "A-003",
+    "Material": "Aluminium"
+  },
+  {
+    "ElementID": "E-010",
+    "Category": "Ducts",
+    "Family": "Rectangular Duct",
+    "Type": "600x300",
+    "Level": "L3",
+    "FireRating": "None",
+    "AssetID": "A-010",
+    "Material": "Galvanised Steel"
+  },
+  {
+    "ElementID": "E-011",
+    "Category": "Pipes",
+    "Family": "Steel Pipe",
+    "Type": "DN100",
+    "Level": "L1",
+    "FireRating": "None",
+    "AssetID": "A-011",
+    "Material": "TBD"
+  },
+  {
+    "ElementID": "E-001",
+    "Category": "Walls",
+    "Family": "Basic Wall",
+    "Type": "Interior - 150mm",
+    "Level": "L1",
+    "FireRating": "60 min",
+    "AssetID": "A-012",
+    "Material": "Concrete"
+  }
+]

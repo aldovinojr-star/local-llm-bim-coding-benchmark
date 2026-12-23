@@ -1,0 +1,65 @@
+{
+  "required_parameters": [
+    "ElementID",
+    "Category",
+    "Family",
+    "Type",
+    "Level",
+    "FireRating",
+    "AssetID",
+    "Material"
+  ],
+  "valid_levels": ["Basement", "L0", "L1", "L2", "L3", "Roof"],
+  "valid_fire_ratings": ["None", "30 min", "60 min", "90 min", "120 min"],
+  "generic_materials": ["Generic", "Unknown", "TBD", "N/A"],
+  "category_rules": {
+    "Walls": {
+      "required_fields": ["ElementID", "Category", "Family", "Type", "Level", "FireRating", "AssetID", "Material"],
+      "valid_levels": ["Basement", "L0", "L1", "L2", "L3", "Roof"],
+      "valid_fire_ratings": ["30 min", "60 min", "90 min", "120 min"],
+      "fire_rating_required": true
+    },
+    "Doors": {
+      "required_fields": ["ElementID", "Category", "Family", "Type", "Level", "FireRating", "AssetID", "Material"],
+      "valid_levels": ["Basement", "L0", "L1", "L2", "L3", "Roof"],
+      "valid_fire_ratings": ["30 min", "60 min", "90 min"],
+      "fire_rating_required": true
+    },
+    "Windows": {
+      "required_fields": ["ElementID", "Category", "Family", "Type", "Level", "FireRating", "AssetID", "Material"],
+      "valid_levels": ["Basement", "L0", "L1", "L2", "L3", "Roof"],
+      "valid_fire_ratings": ["None", "30 min", "60 min"],
+      "fire_rating_required": false
+    },
+    "Floors": {
+      "required_fields": ["ElementID", "Category", "Family", "Type", "Level", "FireRating", "AssetID", "Material"],
+      "valid_levels": ["Basement", "L0", "L1", "L2", "L3", "Roof"],
+      "valid_fire_ratings": ["None", "30 min", "60 min", "90 min", "120 min"],
+      "fire_rating_required": false
+    },
+    "Columns": {
+      "required_fields": ["ElementID", "Category", "Family", "Type", "Level", "FireRating", "AssetID", "Material"],
+      "valid_levels": ["Basement", "L0", "L1", "L2", "L3", "Roof"],
+      "valid_fire_ratings": ["None", "30 min", "60 min", "90 min", "120 min"],
+      "fire_rating_required": false
+    },
+    "Beams": {
+      "required_fields": ["ElementID", "Category", "Family", "Type", "Level", "FireRating", "AssetID", "Material"],
+      "valid_levels": ["Basement", "L0", "L1", "L2", "L3", "Roof"],
+      "valid_fire_ratings": ["None", "30 min", "60 min", "90 min", "120 min"],
+      "fire_rating_required": false
+    },
+    "Ducts": {
+      "required_fields": ["ElementID", "Category", "Family", "Type", "Level", "FireRating", "AssetID", "Material"],
+      "valid_levels": ["Basement", "L0", "L1", "L2", "L3", "Roof"],
+      "valid_fire_ratings": ["None", "30 min", "60 min", "90 min", "120 min"],
+      "fire_rating_required": false
+    },
+    "Pipes": {
+      "required_fields": ["ElementID", "Category", "Family", "Type", "Level", "FireRating", "AssetID", "Material"],
+      "valid_levels": ["Basement", "L0", "L1", "L2", "L3", "Roof"],
+      "valid_fire_ratings": ["None", "30 min", "60 min", "90 min", "120 min"],
+      "fire_rating_required": false
+    }
+  }
+}

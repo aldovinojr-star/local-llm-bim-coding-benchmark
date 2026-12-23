@@ -1,0 +1,174 @@
+{
+  "submission": "glimmer-splash-64k",
+  "checks_passed": 19,
+  "checks_total": 23,
+  "checks": [
+    {
+      "id": "cli_help",
+      "check": "CLI help exits successfully",
+      "expected": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "id": "csv_valid",
+      "check": "Valid CSV preserves its element",
+      "expected": 1,
+      "actual": 1,
+      "passed": true
+    },
+    {
+      "id": "json_valid",
+      "check": "Valid JSON preserves its element",
+      "expected": 1,
+      "actual": 1,
+      "passed": true
+    },
+    {
+      "id": "valid_wall",
+      "check": "Valid wall is compliant",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "id": "required_family",
+      "check": "Missing Family detected",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "id": "duplicate_element",
+      "check": "Duplicate ElementID detected on both records",
+      "expected": 2,
+      "actual": 1,
+      "passed": false
+    },
+    {
+      "id": "duplicate_asset",
+      "check": "Duplicate AssetID detected on both records",
+      "expected": 2,
+      "actual": 1,
+      "passed": false
+    },
+    {
+      "id": "invalid_rating",
+      "check": "Invalid fire rating detected",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "id": "category_rating",
+      "check": "Window rating 180 excluded by its own rules",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "id": "category_material",
+      "check": "Invalid wall material detected",
+      "expected": true,
+      "actual": false,
+      "passed": false
+    },
+    {
+      "id": "whitespace",
+      "check": "Required whitespace-only value detected",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "id": "missing_id",
+      "check": "Missing ElementID remains visible for QA",
+      "expected": 1,
+      "actual": 1,
+      "passed": true
+    },
+    {
+      "id": "missing_category",
+      "check": "Missing Category remains visible for QA",
+      "expected": 1,
+      "actual": 1,
+      "passed": true
+    },
+    {
+      "id": "null_family",
+      "check": "JSON null Family triggers required rule",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "id": "unrelated_csv",
+      "check": "Unrelated CSV schema rejected",
+      "expected": true,
+      "actual": false,
+      "passed": false
+    },
+    {
+      "id": "malformed_json",
+      "check": "Malformed JSON rejected",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "id": "mixed_json",
+      "check": "Invalid non-object JSON entry rejected",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "id": "info_compliance",
+      "check": "Info-only issue remains compliant",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "id": "configured_level",
+      "check": "Configured allowed level accepted",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "id": "invalid_level",
+      "check": "Invalid level flagged under default configuration",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "id": "empty_dataset",
+      "check": "Empty JSON array parses correctly",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "id": "empty_report",
+      "check": "Empty report serializes JSON null and CSV blank",
+      "expected": [
+        null,
+        ""
+      ],
+      "actual": [
+        null,
+        ""
+      ],
+      "passed": true
+    },
+    {
+      "id": "category_stats",
+      "check": "JSON includes category aggregates",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    }
+  ]
+}

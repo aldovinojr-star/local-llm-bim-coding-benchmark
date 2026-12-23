@@ -1,0 +1,76 @@
+{
+  "elements": [
+    {
+      "ElementID": "WALL-101",
+      "Category": "Walls",
+      "Family": "Concrete Wall",
+      "Type": "200mm",
+      "Level": "L1",
+      "FireRating": "120 min",
+      "AssetID": "AST-101",
+      "Material": "Concrete",
+      "Description": "Load-bearing wall",
+      "Manufacturer": "Acme"
+    },
+    {
+      "ElementID": "DOOR-101",
+      "Category": "Doors",
+      "Family": "Fire Door",
+      "Type": "FD60",
+      "Level": "L2",
+      "FireRating": "60 min",
+      "AssetID": "AST-102",
+      "Material": "Steel",
+      "Description": "Stair door",
+      "Manufacturer": "Acme",
+      "Hardware": "Lever Handle"
+    },
+    {
+      "ElementID": "WIN-101",
+      "Category": "Windows",
+      "Family": "Aluminium Window",
+      "Type": "Double Glazed",
+      "Level": 2,
+      "FireRating": "N/A",
+      "AssetID": "AST-103",
+      "Material": "Aluminium",
+      "Description": "Office window",
+      "Manufacturer": "GlassCo"
+    },
+    {
+      "ElementID": "PIPE-101",
+      "Category": "Pipes",
+      "Family": "Steel Pipe",
+      "Type": "DN50",
+      "Level": "L1",
+      "FireRating": "N/A",
+      "AssetID": "AST-101",
+      "Material": "Steel",
+      "Description": "Water riser",
+      "Manufacturer": "PlumbCo",
+      "Diameter": "50mm"
+    },
+    {
+      "ElementID": "DUCT-101",
+      "Category": "Ducts",
+      "Family": "Rectangular Duct",
+      "Type": "300x150",
+      "Level": "L1",
+      "FireRating": "90 min",
+      "AssetID": "AST-104",
+      "Material": null,
+      "Description": "Return air duct",
+      "Manufacturer": "AirCo"
+    },
+    {
+      "ElementID": "FURN-101",
+      "Category": "Furniture",
+      "Family": "Desk",
+      "Type": "Office Desk",
+      "Level": "   ",
+      "FireRating": "N/A",
+      "AssetID": "AST-105",
+      "Material": "Timber"
+    }
+  ]
+}

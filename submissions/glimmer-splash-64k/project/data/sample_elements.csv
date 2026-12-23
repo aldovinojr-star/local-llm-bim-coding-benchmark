@@ -1,0 +1,13 @@
+ElementID,Category,Family,Type,Level,FireRating,AssetID,Material
+E-001,Walls,Basic Wall,Interior - 150mm,L1,60 min,A-001,Concrete
+E-002,Doors,Single Flush,Fire Door 900x2100,L1,60 min,A-002,Steel
+E-003,Windows,Fixed Window,Aluminium 1200x1500,L2,None,A-003,Aluminium
+E-004,Floors,Concrete Slab,150mm Reinforced,L2,90 min,A-004,Concrete
+E-005,Walls,Basic Wall,Exterior - 300mm,L9,60 min,A-005,Brick
+E-006,Doors,Single Flush,Standard 900x2100,L1,45 min,A-006,Wood
+E-007,Columns,Concrete Column,300x300,L1,None,A-007,Concrete
+E-008,Beams,Steel Beam,UB 610x229,,None,A-008,Steel
+E-009,Windows,Fixed Window,Aluminium 1200x1500,L1,None,A-003,Aluminium
+E-010,Ducts,Rectangular Duct,600x300,L3,None,A-010,Galvanised Steel
+E-011,Pipes,Steel Pipe,DN100,L1,None,A-011,TBD
+E-001,Walls,Basic Wall,Interior - 150mm,L1,60 min,A-012,Concrete

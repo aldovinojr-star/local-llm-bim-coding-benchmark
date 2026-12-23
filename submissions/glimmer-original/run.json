@@ -40,5 +40,11 @@
   "notes": [
     "24 benchmark-related completions selected using request_max_tokens=16000 or 16384; two other captured completions excluded.",
     "Duplicates only flagged after first occurrence; malformed JSON entries logged but excluded from report."
-  ]
+  ],
+  "max_observed_combined_tokens": 38815,
+  "max_observed_single_output_tokens": 4072,
+  "captured_interval_seconds": null,
+  "peak_memory_bytes": null,
+  "peak_swap_bytes": null,
+  "log_coverage": "partial or unconfirmed"
 }

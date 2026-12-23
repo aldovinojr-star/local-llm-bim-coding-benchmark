@@ -16,7 +16,7 @@ ROOT=HERE.parent
 
 def main():
     p=argparse.ArgumentParser(description=__doc__)
-    p.add_argument("submission",choices=("qwen4","glimmer","custom"))
+    p.add_argument("submission",choices=("qwen4","glimmer","qwen4-128k","glimmer-splash-64k","glimmer-splash-128k","custom"))
     p.add_argument("--project",type=Path,help="Path to custom or overridden project")
     p.add_argument("--adapter",type=Path,help="Python adapter defining build_cases(project, tmp)")
     p.add_argument("--json",type=Path,help="Optional result file")
@@ -24,7 +24,7 @@ def main():
     defaults={"qwen4":"qwen4-original","glimmer":"glimmer-original"}
     if args.submission=="custom" and (args.project is None or args.adapter is None):
         p.error("custom requires --project and --adapter")
-    project=(args.project or ROOT/"submissions"/defaults.get(args.submission,"")/"project").resolve()
+    project=(args.project or ROOT/"submissions"/defaults.get(args.submission,args.submission)/"project").resolve()
     adapter=(args.adapter or HERE/"adapters"/f"{args.submission}.py").resolve()
     if not project.is_dir() or not adapter.is_file():p.error("project or adapter not found")
     sys.path.insert(0,str(project))

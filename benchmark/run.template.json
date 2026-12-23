@@ -37,5 +37,11 @@
   "independent_passed": null,
   "independent_total": 23,
   "weighted_audit_score": null,
-  "notes": []
+  "notes": [],
+  "max_observed_combined_tokens": null,
+  "max_observed_single_output_tokens": null,
+  "captured_interval_seconds": null,
+  "peak_memory_bytes": null,
+  "peak_swap_bytes": null,
+  "log_coverage": null
 }

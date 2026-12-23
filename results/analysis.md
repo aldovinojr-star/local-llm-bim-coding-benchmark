@@ -1,37 +1,44 @@
-# Original comparison and audit notes
+# Five-run audit: December 23–24, 2026
 
-The original tester ran both models on a MacBook Pro M4 Pro with 48 GB RAM, Bionic and OpenCode, using the supplied task prompt in separate empty environments. Both builds completed on December 23, 2026.
+## What the scores mean
 
-## Rubric assessment
+See [rubric](../benchmark/RUBRIC.md) and the historical [baseline audit](baseline-v1-analysis.md). One build per configuration. The 23 checks are matched, adapted to each generated API and its supplied rules; not a common black-box test dataset and not an industry-standard score. No generated code was corrected. Mac logs show all generated tests passed; a separate standard-library compatibility harness executed those methods as well (native pytest was unavailable in the audit environment). Independently run the included 23-check adapters.
 
-| Category | Maximum | Qwen4 | Glimmer | Explanation |
-|---|---:|---:|---:|---|
-| Functional correctness | 25 | 9 | 21 | Qwen4 CLI does not compile; several configured rules and compliance functions fail. Glimmer runs end-to-end but misses all-member duplicate policy. |
-| Architecture | 15 | 10 | 14 | Both modular; Glimmer has coherent typed input/result APIs and reporting. |
-| Robustness | 15 | 4 | 8 | Qwen4 silently drops missing-ID rows and null handling is faulty. Glimmer preserves missing IDs, but silently ignores surplus CSV fields, duplicate headers and excludes malformed JSON entries from compliance. |
-| Testing | 15 | 6 | 13 | Qwen4 38 passing self-tests omit CLI and sometimes assert assigned values. Glimmer 58 passing self-tests include meaningful CLI and report tests, but omit significant malformed input cases. |
-| BIM applicability | 10 | 5 | 8 | Glimmer supports category rating and material rules and meaningful severity/statistics; custom parameters need improvement. |
-| Maintainability | 10 | 5 | 8 | Qwen4 includes duplicated and inconsistent logic. Glimmer has more consistent APIs, documentation and logging. |
-| Extensibility | 5 | 3 | 4 | Both separate parsing from validation; Glimmer exposes a reusable result and validator. |
-| Security/dependencies | 5 | 4 | 3 | Both use standard library; neither neutralizes malicious CSV formula values. Glimmer also silently accepts malformed config values and output write errors can escape the documented error code. These are qualitative reviewer penalties, not a comprehensive security ranking. |
-| **Total** | **100** | **46** | **79** | Weighted judgments, not computed directly from test counts. |
+| Rubric category | Max | Qwen4 64K | Qwen4 128K | Glimmer oMLX 64K | Glimmer Splash 64K | Glimmer Splash 128K |
+|---|---:|---:|---:|---:|---:|---:|
+| Functional correctness | 25 | 9 | 15 | 21 | 20 | 22 |
+| Architecture | 15 | 10 | 12 | 14 | 14 | 15 |
+| Robustness | 15 | 4 | 6 | 8 | 11 | 11 |
+| Testing quality | 15 | 6 | 10 | 13 | 14 | 14 |
+| BIM applicability | 10 | 5 | 5 | 8 | 8 | 9 |
+| Maintainability | 10 | 5 | 6 | 8 | 8 | 9 |
+| Extensibility | 5 | 3 | 4 | 4 | 4 | 5 |
+| Security and dependencies | 5 | 4 | 3 | 3 | 3 | 3 |
+| **Total** | **100** | **46** | **61** | **79** | **82** | **88** |
+| Matched checks passed | 23 | 10 | 15 | 19 | 19 | 21 |
 
-Original Mac pytest logs report 38/38 and 58/58. In the separate audit environment, all test methods were successfully executed against a simple compatibility harness (not native pytest, which was unavailable). The included 23-check runner independently reproduces the 10/23 and 19/23 matched results.
+## Findings
 
-Glimmer's sample CLI was independently exercised: CSV 15 records, 7 compliant, 46.67%; JSON 6 records, 3 compliant, 50.0%. Both exited 1 with Critical findings and produced reports. Qwen4's generated CLI has invalid Python syntax at line 37: `let config = ValidationConfig()`. Its original code is intentionally not corrected here.
+- **Qwen4 64K:** CLI contains invalid Python syntax (`let config = ValidationConfig()`); silently drops missing identifier/category records, required/numeric rules fail; self-tests do not cover key defects.
+- **Qwen4 128K:** declared console entry point works, but `python -m bim_qa.cli` silently does nothing. Default CLI uses only two of eight required fields; explicit bundled rules change its own "valid" CSV result from 15/15 to 5/15 compliant. CSV layout omits compliance percentages; configured severity and allowed levels are ignored. Non-scalar IDs/categories crash. Duplicate detection marks only subsequent records, and category material rules do not exist. 65 generated tests pass but some only check whether output exists or accept either success/violation exit codes.
+- **Glimmer oMLX 64K:** actual sample CLI CSV 7/15 compliant (46.67%), JSON 3/6 (50%). Later duplicate occurrences only; malformed JSON entries skipped, unrelated CSV accepted. See historical notes.
+- **Glimmer Splash 64K:** sample CSV and JSON 7/12 compliant (58.33%), correct report output with `--fail-on-critical` and exit 1. Rejects mixed malformed JSON; category material allow-lists not implemented and unrelated schema accepted. Duplicate detection later-only. Programmatic elements share default `source_index=0`, causing category/compliance miscount; category required list replaces global rules. Output handling and CSV formatting improved, but unescaped formula values remain.
+- **Glimmer Splash 128K:** sample CSV 8/14 (57.14%), JSON 2/6 (33.33%); identical with default and explicit bundled config and exit 1. Independent checks fail only the strict all-occurrence duplicate policy (both ElementID and AssetID). Supports material allow-lists, rejected unrelated CSV headers, properly combines global and category requirements and fixed default index collision. Remaining exploratory defects: surplus row values silently discarded; JSON nested values stringified and accepted for required fields, canonical JSON key collisions overwrite values; same JSON/CSV output path overwrites one report; invalid UTF-8 raises traceback; CSV formula injection not mitigated; category stats split case variants. The generated CLI's output-error exit 3 is documented and distinct. Synthetic sample datasets differ and their compliance percentages are not model quality scores.
 
-Additional stricter probes (Glimmer only): 3/12 passed, including the two actual sample CLI runs and a computed 66.67% compliance case. Failures included malformed JSON records excluded from compliance, surplus CSV columns, duplicate CSV headers, nonboolean configuration, extra required parameters, configured nonnumeric fire ratings, report-write error exit codes, CSV formula injection, and case-variant category aggregation. Those exploratory probes were not run on Qwen4 and are not used as a directly matched pass count.
+## Performance and controlled-comparison limits
 
-## Performance measurement
+| Run | OpenCode build | OpenCode rate | Captured log interval | Entries | Output tokens | Median request tok/s | Peak | Largest combined | Config cap reached |
+|---|---|---:|---|---:|---:|---:|---:|---:|---:|
+| Qwen4 64K | 16m19s | 225.5 | 11m35s | 192 | 114482 | 173.75 | 363.7 | 50082 | 2 |
+| Qwen4 128K | Unknown | Unknown | 12m18s | 164 | 184600 | 334.4 | 369.2 | 111827 | 0 |
+| Glimmer oMLX 64K | 41m11s | 11.9 | Not established | 24 selected | 29001 | 13.7 | 14.1 | 38815 | 0 |
+| Glimmer Splash 64K | 12m33s | 48.4 | 11m08s | 23 | 29828 | 56.2 | 72.9 | 43155 | 0 |
+| Glimmer Splash 128K | Unknown | Unknown | 18m28s | 15 | 34499 | 39.6 | 51.1 | 45860 | 0 |
 
-Qwen4's 192 completed entries sum to 114,482 output tokens. Its log spans 695 seconds; the OpenCode build took 979 seconds. Median reported request rate 173.75 tok/s; peak 363.7 tok/s. Max combined observed input/output 50,082. Two requests reached 16,384 output tokens.
+Captured counts, cap reaches and speeds describe available logs only, not total agent activity. Splash 128K Glimmer request 5 emitted 16,604 tokens (above the prior 16,384 cap), but max combined context stayed below 64K. Qwen4 128K used 111,827 combined tokens. Qwen4's 128K log ends before final source files were modified. Glimmer recovered log is transcribed from the tester's terminal output; the first request is missing. oMLX selected 24 of 26 completions via configured caps 16000/16384. Median per-request decoding rates are not whole-session rates and may differ in definition across backends. No end-to-end 128K times or peak memory/swap measurements were supplied.
 
-Glimmer's full export contains 26 completed requests; 24 benchmark-related entries were selected using request_max_tokens 16000 or 16384, excluding two apparent helper requests with other caps. Selected output total 29,001; summed request durations 2432.40s; median 13.7 tok/s; peak 14.1 tok/s; max combined input/output 38,815. No selected request reached its output limit. OpenCode build took 2471 seconds.
+The tested configurations differ in model, quantization, runtime, draft, reasoning behavior and possibly sampling. Both context and output caps changed together, so neither variable is independently isolated. The Glimmer Splash 64K run started from the home directory and created a subproject instead of the prepared workspace. Versions/revisions and effective reasoning for Glimmer are not fully verified. The observed Qwen4 128K run had thinking off; Glimmer reported effort absent and warnings that custom "high" could not map. There is one build per configuration; no variance estimates. The strongest claim supported is that this Glimmer 128K *submission* scored best in this audit, whereas Qwen4 128K reported the highest captured median decode rate.
 
-These sample logs do not necessarily cover the entire timed task; request durations can overlap, and request-rate definitions may differ across engines. The token and request comparison describes the captured records, not verified full-run accounting.
+## Reproduction and next experiments
 
-The runtime and effective reasoning settings were not controlled across the two models. In particular, Qwen4 logged thinking off, while Glimmer's backend could not map the client's high reasoning request. Glimmer had no speculative decoding activation messages in the inspected backend log. Its DFlash2 status remains unconfirmed. Do not infer intrinsic model speed or general coding superiority from a single build.
-
-## Reproducibility
-
-Use the original prompt in a completely separate empty workspace. Re-run multiple times per configuration; distinguish practical end-to-end build speed from controlled model performance. Existing generated projects are deliberately preserved including their defects; audit adapters do not repair their implementations.
+Use the exact prompt in fresh folders outside the repository and no manual fixes. Repeat each configuration at least three times; report failures and timeout limits in advance. Match agent version, reasoning, sampling, hardware, backend and token budgets where possible. Then isolate context from output using a pre-declared factorial comparison where the backend supports it. Record actual full-run time and memory, not only request rate. For new code interfaces use an adapter; do not modify generated code to pass checks.

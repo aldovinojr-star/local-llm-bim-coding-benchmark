@@ -1,0 +1,32 @@
+[
+  {
+    "ElementID": "WALL_001",
+    "Category": "Wall",
+    "Family": "Basic Wall",
+    "Type": "Exterior",
+    "Level": "1",
+    "FireRating": "2-hour",
+    "AssetID": "ASSET_001",
+    "Material": "Concrete"
+  },
+  {
+    "ElementID": "WALL_002",
+    "Category": "Wall",
+    "Family": "Basic Wall",
+    "Type": "Interior",
+    "Level": "1",
+    "FireRating": "1-hour",
+    "AssetID": "ASSET_002",
+    "Material": "Gypsum"
+  },
+  {
+    "ElementID": "DOOR_001",
+    "Category": "Door",
+    "Family": "Single-Flush",
+    "Type": "Panel",
+    "Level": "1",
+    "FireRating": "1-hour",
+    "AssetID": "ASSET_003",
+    "Material": "Wood"
+  }
+]

@@ -1,0 +1,31 @@
+# Recovered completion entries transcribed from tester's terminal export; records 2–16; initial request 1 not captured.
+[2026-12-23 23:54:39][DEBUG] 23:54:39 Started · request 2 · input 7,955 · cached 0 · reuse ended: KV matched 32 tokens past the last state · effort absent
+[2026-12-23 23:55:12][DEBUG] 23:55:12 Done · request 2 · input 7,955 · cached 0 · output 135 · tools 12·a67e0e67 · TTFT 28.8s · 39.3 tok/s · 5.0 tok/cycle
+[2026-12-23 23:55:12][DEBUG] 23:55:12 Started · request 3 · input 1,199 · cached 0 · reuse ended: KV matched 32 tokens past the last state · effort absent
+[2026-12-23 23:55:23][DEBUG] 23:55:23 Done · request 3 · input 1,199 · cached 0 · output 277 · TTFT 4.1s · 38.1 tok/s · 4.7 tok/cycle
+[2026-12-23 23:55:23][DEBUG] 23:55:23 Started · request 4 · input 8,135 · cached 7,936 · reuse ended: KV matched 96 tokens past the last state · effort absent
+[2026-12-23 23:55:27][DEBUG] 23:55:27 Done · request 4 · input 8,135 · cached 7,936 · output 75 · tools 12·a67e0e67 · TTFT 2.2s · 50.1 tok/s · 6.2 tok/cycle
+[2026-12-23 23:55:27][DEBUG] 23:55:27 Started · request 5 · input 8,317 · cached 8,192 · reuse ended: prompt parts from the cache at 8,192 · effort absent
+[2026-12-24 00:03:53][DEBUG] 00:03:53 Done · request 5 · input 8,317 · cached 8,192 · output 16,604 · tools 12·a67e0e67 · TTFT 1.4s · 32.9 tok/s · 4.3 tok/cycle
+[2026-12-24 00:03:53][DEBUG] 00:03:53 Started · request 6 · input 25,082 · cached 0 · reuse ended: KV matched 32 tokens past the last state · effort absent
+[2026-12-24 00:06:47][DEBUG] 00:06:47 Done · request 6 · input 25,082 · cached 0 · output 3,835 · tools 12·a67e0e67 · TTFT 95.6s · 49.3 tok/s · 6.4 tok/cycle
+[2026-12-24 00:06:47][DEBUG] 00:06:47 Started · request 7 · input 29,123 · cached 28,896 · reuse ended: prompt parts from the cache at 28,896 · effort absent
+[2026-12-24 00:10:22][DEBUG] 00:10:22 Done · request 7 · input 29,123 · cached 28,896 · output 8,445 · tools 12·a67e0e67 · TTFT 2.7s · 39.6 tok/s · 5.3 tok/cycle
+[2026-12-24 00:10:22][DEBUG] 00:10:22 Started · request 8 · input 37,748 · cached 37,536 · reuse ended: prompt parts from the cache at 37,536 · effort absent
+[2026-12-24 00:10:30][DEBUG] 00:10:30 Done · request 8 · input 37,748 · cached 37,536 · output 142 · tools 12·a67e0e67 · TTFT 2.5s · 28.7 tok/s · 3.6 tok/cycle
+[2026-12-24 00:10:30][DEBUG] 00:10:30 Started · request 9 · input 38,613 · cached 37,888 · reuse ended: prompt parts from the cache at 37,888 · effort absent
+[2026-12-24 00:11:00][DEBUG] 00:11:00 Done · request 9 · input 38,613 · cached 37,888 · output 1,021 · tools 12·a67e0e67 · TTFT 4.3s · 40.6 tok/s · 5.3 tok/cycle
+[2026-12-24 00:11:00][DEBUG] 00:11:00 Started · request 10 · input 39,712 · cached 39,616 · reuse ended: prompt parts from the cache at 39,616 · effort absent
+[2026-12-24 00:11:04][DEBUG] 00:11:04 Done · request 10 · input 39,712 · cached 39,616 · output 118 · tools 12·a67e0e67 · TTFT 1.2s · 38.4 tok/s · 4.9 tok/cycle
+[2026-12-24 00:11:04][DEBUG] 00:11:04 Started · request 11 · input 39,870 · cached 39,808 · reuse ended: prompt parts from the cache at 39,808 · effort absent
+[2026-12-24 00:12:06][DEBUG] 00:12:06 Done · request 11 · input 39,870 · cached 39,808 · output 1,967 · tools 12·a67e0e67 · TTFT 0.8s · 32.2 tok/s · 4.1 tok/cycle
+[2026-12-24 00:12:06][DEBUG] 00:12:06 Started · request 12 · input 41,862 · cached 41,824 · reuse ended: prompt parts from the cache at 41,824 · effort absent
+[2026-12-24 00:12:17][DEBUG] 00:12:17 Done · request 12 · input 41,862 · cached 41,824 · output 480 · tools 12·a67e0e67 · TTFT 0.5s · 44.3 tok/s · 5.8 tok/cycle
+[2026-12-24 00:12:18][DEBUG] 00:12:18 Started · request 13 · input 43,607 · cached 42,336 · reuse ended: prompt parts from the cache at 42,336 · effort absent
+[2026-12-24 00:12:35][DEBUG] 00:12:35 Done · request 13 · input 43,607 · cached 42,336 · output 558 · tools 12·a67e0e67 · TTFT 6.2s · 51.1 tok/s · 7.0 tok/cycle
+[2026-12-24 00:12:35][DEBUG] 00:12:35 Started · request 14 · input 44,213 · cached 44,160 · reuse ended: prompt parts from the cache at 44,160 · effort absent
+[2026-12-24 00:12:38][DEBUG] 00:12:38 Done · request 14 · input 44,213 · cached 44,160 · output 94 · tools 12·a67e0e67 · TTFT 0.8s · 45.1 tok/s · 5.8 tok/cycle
+[2026-12-24 00:12:38][DEBUG] 00:12:38 Started · request 15 · input 44,846 · cached 44,288 · reuse ended: prompt parts from the cache at 44,288 · effort absent
+[2026-12-24 00:12:44][DEBUG] 00:12:44 Done · request 15 · input 44,846 · cached 44,288 · output 119 · tools 12·a67e0e67 · TTFT 3.5s · 42.5 tok/s · 5.4 tok/cycle
+[2026-12-24 00:12:44][DEBUG] 00:12:44 Started · request 16 · input 45,231 · cached 44,960 · reuse ended: prompt parts from the cache at 44,960 · effort absent
+[2026-12-24 00:13:07][DEBUG] 00:13:07 Done · request 16 · input 45,231 · cached 44,960 · output 629 · tools 12·a67e0e67 · TTFT 3.1s · 32.5 tok/s · 4.2 tok/cycle

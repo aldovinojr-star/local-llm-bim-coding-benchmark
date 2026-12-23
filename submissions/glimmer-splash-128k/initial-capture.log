@@ -1,0 +1,14 @@
+  "max_completion_tokens": 32768,
+[2026-12-23 23:54:39][WARN][muse-glimmer-1.5-30b-qad-mlx] No valid custom reasoning fields found in model 'seudonym/Muse-Glimmer-1.5-30B-QAD-INT4-MLX-4bit'. Reasoning setting 'high' cannot be converted to any custom KVs.
+[2026-12-23 23:54:39][WARN][muse-glimmer-1.5-30b-qad-mlx] No valid custom reasoning fields found in model 'seudonym/Muse-Glimmer-1.5-30B-QAD-INT4-MLX-4bit'. Reasoning setting 'low' cannot be converted to any custom KVs.
+[2026-12-23 23:54:39][DEBUG] 23:54:39 Started · request 2 · input 7,955 · cached 0 · reuse ended: KV matched 32 tokens past the last state · effort absent
+[2026-12-23 23:55:12][DEBUG] 23:55:12 Done · request 2 · input 7,955 · cached 0 · output 135 · tools 12·a67e0e67 · TTFT 28.8s · 39.3 tok/s · 5.0 tok/cycle
+[2026-12-23 23:55:12][DEBUG] 23:55:12 Started · request 3 · input 1,199 · cached 0 · reuse ended: KV matched 32 tokens past the last state · effort absent
+  "max_completion_tokens": 32768,
+[2026-12-23 23:55:12][WARN][muse-glimmer-1.5-30b-qad-mlx] No valid custom reasoning fields found in model 'seudonym/Muse-Glimmer-1.5-30B-QAD-INT4-MLX-4bit'. Reasoning setting 'high' cannot be converted to any custom KVs.
+[2026-12-23 23:55:23][DEBUG] 23:55:23 Done · request 3 · input 1,199 · cached 0 · output 277 · TTFT 4.1s · 38.1 tok/s · 4.7 tok/cycle
+[2026-12-23 23:55:23][DEBUG] 23:55:23 Started · request 4 · input 8,135 · cached 7,936 · reuse ended: KV matched 96 tokens past the last state · effort absent
+[2026-12-23 23:55:27][DEBUG] 23:55:27 Done · request 4 · input 8,135 · cached 7,936 · output 75 · tools 12·a67e0e67 · TTFT 2.2s · 50.1 tok/s · 6.2 tok/cycle
+  "max_completion_tokens": 32768,
+[2026-12-23 23:55:27][WARN][muse-glimmer-1.5-30b-qad-mlx] No valid custom reasoning fields found in model 'seudonym/Muse-Glimmer-1.5-30B-QAD-INT4-MLX-4bit'. Reasoning setting 'high' cannot be converted to any custom KVs.
+[2026-12-23 23:55:27][DEBUG] 23:55:27 Started · request 5 · input 8,317 · cached 8,192 · reuse ended: prompt parts from the cache at 8,192 · effort absent

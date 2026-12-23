@@ -1,0 +1,16 @@
+ElementID,Category,Family,Type,Level,FireRating,AssetID,Material
+,Wall,Basic Wall,Exterior,1,2-hour,ASSET_001,Concrete
+WALL_002,Wall,Basic Wall,Interior,1,invalid-rating,ASSET_002,Gypsum
+WALL_003,Wall,Load Bearing Wall,Exterior,999,4-hour,ASSET_003,Brick
+DOOR_001,Door,Single-Flush,Panel,1,20-minute,ASSET_004,Wood
+DOOR_002,Door,Double-Flush,Panel,1,invalid-rating,ASSET_005,Steel
+DOOR_003,Door,Sliding,Glass,2,45-minute,ASSET_006,Aluminum
+WINDOW_001,Window,Fixed,Single,1,invalid-rating,ASSET_007,Glass
+WINDOW_002,Window,Casement,Top-hung,2,invalid-rating,ASSET_008,Wood
+WINDOW_003,Window,Sliding,Track,2,invalid-rating,ASSET_009,Aluminum
+BEAM_001,Beam,Steel I-Beam,W12x26,1,invalid-rating,ASSET_010,Steel
+BEAM_002,Beam,Concrete T-Beam,T10x24,1,invalid-rating,ASSET_011,Concrete
+BEAM_003,Beam,Wood Joist,2x10,1,invalid-rating,ASSET_012,Wood
+COLUMN_001,Column,Steel H-Column,W8x31,1,invalid-rating,ASSET_013,Steel
+COLUMN_002,Column,Concrete C1,C4x12,1,invalid-rating,ASSET_014,Concrete
+COLUMN_003,Column,Wood Post,6x6,1,invalid-rating,ASSET_015,Wood

@@ -8,28 +8,21 @@ Standard coding benchmarks often measure isolated functions. This benchmark asks
 
 The generated software uses synthetic data, not real client BIM models.
 
-## Original benchmark results
+## Results (v2 — five runs, December 23–24, 2026)
 
-One completed project per model, December 23, 2026; MacBook Pro M4 Pro, 48 GB unified memory; Bionic, OpenCode, Python 3.11.18, pytest 9.2.0, context 65,536 tokens, configured output 16,384.
+**MacBook Pro M4 Pro, 48 GB unified memory · Bionic · OpenCode Build · Python 3.11.18 · pytest 9.2.0.** Each row is one build, not an average of replicated trials.
 
-| Metric | Qwen4 35B A3B | Muse Glimmer 1.5 30B |
-|---|---:|---:|
-| Runtime | Splash Metal 1.9.3 | oMLX |
-| Target quantization | MLX 4-bit | QAD INT4 MLX |
-| Speculative decoding | DFlash2 configured | Unconfirmed |
-| OpenCode build duration | 16m 19s | 41m 11s |
-| OpenCode reported speed | 225.5 tok/s | 11.9 tok/s |
-| Median reported request rate | 173.8 tok/s | 13.7 tok/s |
-| Maximum reported request rate | 363.7 tok/s | 14.1 tok/s |
-| Output tokens in selected logs | 114,482 | 29,001 |
-| Requests in selected logs | 192 | 24 |
-| Maximum observed input | 49,513 | 38,332 |
-| Output-limit hits | 2 | 0 |
-| Model-generated pytest tests passed | 38/38 | 58/58 |
-| Matched independent checks passed | 10/23 | 19/23 |
-| Weighted code quality (audit judgment) | 46/100 | 79/100 |
+| Model / runtime | Context / output | Quality /100 | Independent /23 | Generated tests passed | Median request tok/s | OpenCode wall time |
+|---|---|---:|---:|---:|---:|---:|
+| Qwen4 35B A3B MLX 4bit / Splash + DFlash2 | 64K / 16K | 46 | 10 | 38/38 | 173.8 | 16m19s |
+| Qwen4 35B A3B MLX 4bit / Splash + DFlash2 | 128K / 32K | 61 | 15 | 65/65 | **334.4** | Not reported |
+| Muse Glimmer 1.5 30B QAD / oMLX (draft unconfirmed) | 64K / 16K | 79 | 19 | 58/58 | 13.7 | 41m11s |
+| Muse Glimmer 1.5 30B QAD / Splash + official INT4 Assistant | 64K / 16K | 82 | 19 | 67/67 | 56.2 | 12m33s |
+| Muse Glimmer 1.5 30B QAD / Splash + official INT4 Assistant | 128K / 32K | **88** | **21** | 73/73 | 39.6 | Not reported |
 
-Qwen4 won on build time; Glimmer won on correctness and used fewer captured requests and output tokens. This is **not a controlled comparison of the model architectures or inference engines**, and the captured log figures are not guaranteed to cover the full task. See [audit notes](results/analysis.md).
+Qwen4 128K used up to 111,827 combined tokens; Glimmer 128K peaked at 45,860 and one response generated 16,604 tokens, above the old output cap. Glimmer's two failed checks reflect the stricter benchmark's all-occurrences duplicate policy. Qwen4 128K had no captured cap reaches, compared with two at 64K. All log statistics are for captured requests only. The 128K log intervals (12m18s and 18m28s) are **not verified full build times**.
+
+See [all results and limitations](results/analysis.md), [machine-readable CSV](results/comparison.csv), [JSON metadata](results/comparison.json), and [historical baseline](results/baseline-v1-analysis.md). Source projects are preserved, including defects.
 
 ## Reproduce the benchmark with your own model
 
@@ -63,7 +56,7 @@ For the original OpenCode setup:
 opencode
 ```
 
-Select your local model, open a new Build session and submit the original prompt verbatim. Use a 64K context and 16K maximum output if supported by the model/server. Start timing before prompt submission and stop when the agent completes or reaches your predeclared time cap. Keep the inference server running; log performance using its supported instrumentation. The original runs used different runtimes and reasoning control was not fully matched.
+Select your local model, open a new Build session and submit the original prompt verbatim. For v1 use 65,536 context and 16,384 output; for v2 use 131,072 context and 32,768 output if supported by the model/server. Predeclare the configuration and verify actual runtime settings. Record differences rather than silently altering limits. Start timing before prompt submission and stop when the agent completes or reaches your predeclared time cap. Keep the inference server running; log performance using its supported instrumentation. The original runs used different runtimes and reasoning control was not fully matched.
 
 Do not assist, fix code manually, add requirements, provide the evaluation criteria, or tell the agent about another model's failures mid-run. If you must intervene, document what happened. Record incomplete runs too. For a more controlled experiment, predeclare the same sampling, reasoning, context, concurrency and time limits; run at least three independent builds per configuration.
 
@@ -79,14 +72,17 @@ Keep raw performance statistics (where available), benchmark wall time, model ID
 
 ### 5. Independently audit
 
-Run the included audits for the original builds from the repository root:
+Run the included audits for the five builds from the repository root:
 
 ```bash
 python3 -B benchmark/run_checks.py qwen4 --json audit-output/qwen4.json
 python3 -B benchmark/run_checks.py glimmer --json audit-output/glimmer.json
+python3 -B benchmark/run_checks.py qwen4-128k --json audit-output/qwen4-128k.json
+python3 -B benchmark/run_checks.py glimmer-splash-64k --json audit-output/glimmer-splash-64k.json
+python3 -B benchmark/run_checks.py glimmer-splash-128k --json audit-output/glimmer-splash-128k.json
 ```
 
-These checks intentionally return exit code 1 when any check fails. The original outcomes are 10/23 and 19/23. The harness is standard-library-only; it is independent of the generated pytest suites. See [evaluation details](benchmark/RUBRIC.md).
+These checks intentionally return exit code 1 when any check fails. Expected outcomes in command order: 10/23, 19/23, 15/23, 19/23, 21/23. The harness is standard-library-only; it is independent of the generated pytest suites. See [evaluation details](benchmark/RUBRIC.md).
 
 New submissions may expose different Python interfaces. Prepare a small **read-only adapter** that implements the 23 check IDs in `benchmark/spec.py`; the existing adapters illustrate this. The adapter may translate inputs/outputs to each implementation's interface, but must not supply missing business logic or modify the submitted code. Run:
 
@@ -101,11 +97,21 @@ If independent auditing is not yet possible, submit the model output and self-te
 
 **Safety:** generated code is untrusted. Inspect it first; execute tests in a disposable, isolated environment without secrets or network access. The harness is not a security sandbox.
 
+Performance summaries (use the correct configured limit):
+
+```bash
+python3 benchmark/summarize_logs.py splash submissions/qwen4-128k/performance.log --output-limit 32768
+python3 benchmark/summarize_logs.py splash submissions/glimmer-splash-64k/performance.log --output-limit 16384
+python3 benchmark/summarize_logs.py omlx submissions/glimmer-original/performance.log --benchmark-only
+```
+
+The oMLX selection flag reproduces the original filter and is not a universal filter for later experiments. Cap reaches mean captured output at or above the configured/request limit, not independently verified termination reasons.
+
 ## How to contribute
 
 Open a GitHub issue using the **Benchmark result** template, or submit a pull request containing a new directory under `submissions/`. Include a completed `run.json` based on [the metadata template](benchmark/run.template.json), the original generated project, self-test output, and sanitized performance logs. Include the independent audit JSON if available. Do not include downloaded model weights, virtual environments, API keys, personal account data, proprietary inputs, or full private chat logs. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
-Original generated source files are preserved without fixes. The original pytest logs have user home paths anonymized. The published performance logs contain request statistics, not full prompts.
+All five generated source projects are preserved without fixes. Pytest logs have user home paths anonymized. Glimmer 128K recovered log was transcribed from the tester's terminal. It includes completion records 2–16. The published performance logs contain request statistics, not full prompts.
 
 ## Repository structure
 
@@ -120,7 +126,10 @@ benchmark/
   run.template.json        Model/run metadata schema
 submissions/
   qwen4-original/          Unmodified project, logs and metadata
-  glimmer-original/        Unmodified project, logs and metadata
+  glimmer-original/        oMLX 64K project, logs and metadata
+  qwen4-128k/               Qwen4 128K project, logs and metadata
+  glimmer-splash-64k/       Glimmer Splash 64K project, logs and metadata
+  glimmer-splash-128k/      Glimmer Splash 128K project, logs and metadata
 results/                   Audit output and comparative discussion
 assets/                    Shareable benchmark infographic
 ```

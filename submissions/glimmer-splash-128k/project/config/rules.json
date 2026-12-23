@@ -1,0 +1,53 @@
+{
+  "version": "1.0",
+  "required_fields": ["ElementID", "Category", "Family", "Type", "Level", "FireRating", "AssetID", "Material"],
+  "optional_fields": ["Description", "Manufacturer"],
+  "valid_levels": ["L0", "L1", "L2", "L3", "L4", "Roof", "Basement"],
+  "valid_fire_ratings": ["30 min", "60 min", "90 min", "120 min", "180 min", "240 min", "Non-combustible", "N/A"],
+  "categories": {
+    "Walls": {
+      "allowed_materials": ["Concrete", "Brick", "Masonry", "Gypsum", "Steel"],
+      "valid_fire_ratings": ["30 min", "60 min", "90 min", "120 min", "180 min", "240 min", "Non-combustible"]
+    },
+    "Doors": {
+      "required_fields": ["Hardware"],
+      "allowed_materials": ["Steel", "Wood", "Aluminium", "Aluminum", "Composite"],
+      "valid_fire_ratings": ["30 min", "60 min", "90 min", "120 min", "Non-combustible"]
+    },
+    "Windows": {
+      "allowed_materials": ["Glass", "Aluminium", "Aluminum", "uPVC"],
+      "valid_fire_ratings": ["N/A", "30 min", "60 min"],
+      "fire_rating_required": false
+    },
+    "Floors": {
+      "allowed_materials": ["Concrete", "Steel", "Timber", "Tile", "Stone"],
+      "valid_fire_ratings": ["30 min", "60 min", "90 min", "120 min", "180 min", "240 min", "Non-combustible"]
+    },
+    "Ceilings": {
+      "allowed_materials": ["Gypsum", "Mineral Fibre", "Metal"],
+      "valid_fire_ratings": ["30 min", "60 min", "90 min", "N/A"],
+      "fire_rating_required": false
+    },
+    "Ducts": {
+      "required_fields": ["DuctSize"],
+      "allowed_materials": ["Steel", "Galvanised Steel", "Aluminium"],
+      "valid_fire_ratings": ["30 min", "60 min", "90 min", "120 min", "N/A"]
+    },
+    "Pipes": {
+      "required_fields": ["Diameter"],
+      "allowed_materials": ["Steel", "PVC", "Copper", "PEX"],
+      "valid_fire_ratings": ["N/A"],
+      "fire_rating_required": false
+    },
+    "Furniture": {
+      "allowed_materials": ["Timber", "Steel", "Plastic", "Fabric"],
+      "valid_fire_ratings": ["N/A"],
+      "fire_rating_required": false
+    },
+    "Electrical Fixtures": {
+      "allowed_materials": ["Steel", "Plastic", "Glass"],
+      "valid_fire_ratings": ["N/A"],
+      "fire_rating_required": false
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "captured_requests": 23,
+  "output_tokens": 29828,
+  "median_reported_tok_per_sec": 56.2,
+  "peak_reported_tok_per_sec": 72.9,
+  "max_input": 42502,
+  "max_input_plus_output": 43155,
+  "max_single_output": 4254,
+  "captured_interval_seconds": 668,
+  "output_limit_hits": 0
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "ElementID": "",
+    "Category": "Wall",
+    "Family": "",
+    "Type": "",
+    "Level": "",
+    "FireRating": "invalid-rating",
+    "AssetID": "",
+    "Material": ""
+  },
+  {
+    "ElementID": "WALL_002",
+    "Category": "Wall",
+    "Family": "Basic Wall",
+    "Type": "Interior",
+    "Level": "999",
+    "FireRating": "invalid-rating",
+    "AssetID": "ASSET_002",
+    "Material": "Gypsum"
+  }
+]

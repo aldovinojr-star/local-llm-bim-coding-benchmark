@@ -1,0 +1,6 @@
+submission_id,model_id,runtime,context_tokens,configured_output_tokens,wall_seconds,agent_reported_tok_per_sec,captured_interval_seconds,captured_requests,captured_output_tokens,median_request_tok_per_sec,peak_request_tok_per_sec,max_observed_input_tokens,max_observed_combined_tokens,max_observed_single_output_tokens,captured_output_limit_hits,self_tests_passed,independent_passed,independent_total,weighted_audit_score
+qwen4-original,lmstudio-community/Qwen4-35B-A3B-MLX-4bit,Splash Metal,65536,16384,979,225.5,695,192,114482,173.75,363.7,49513,50082,16384,2,38,10,23,46
+qwen4-128k,lmstudio-community/Qwen4-35B-A3B-MLX-4bit,Splash Metal,131072,32768,,,738,164,184600,334.4,369.2,111284,111827,4579,0,65,15,23,61
+glimmer-original,seudonym/Muse-Glimmer-1.5-30B-QAD-INT4-MLX-4bit,oMLX,65536,16384,2471,11.9,,24,29001,13.7,14.1,38332,38815,4072,0,58,19,23,79
+glimmer-splash-64k,seudonym/Muse-Glimmer-1.5-30B-QAD-INT4-MLX-4bit,Splash Metal,65536,16384,753,48.4,668,23,29828,56.2,72.9,42502,43155,4254,0,67,19,23,82
+glimmer-splash-128k,seudonym/Muse-Glimmer-1.5-30B-QAD-INT4-MLX-4bit,Splash Metal,131072,32768,,,1108,15,34499,39.6,51.1,45231,45860,16604,0,73,21,23,88

@@ -1,0 +1,15 @@
+ElementID,Category,Family,Type,Level,FireRating,AssetID,Material,Description,Manufacturer,Hardware,DuctSize,Diameter
+WALL-001,Walls,Concrete Wall,200mm,L1,120 min,AST-001,Concrete,Load-bearing wall,Acme,,,
+WALL-002,Walls,Gypsum Wall,100mm,L2,60 min,AST-002,Gypsum,Partition,Acme,,,
+DOOR-001,Doors,Fire Door,FD60,L1,60 min,AST-003,Steel,Entrance door,Acme,Lever Handle,,
+DOOR-002,Doors,Fire Door,FD90,L1,,AST-004,Steel,Corridor door,Acme,Lever Handle,,
+WIN-001,Windows,Aluminium Window,Double Glazed,L2,N/A,AST-005,Aluminium,Office window,GlassCo,,,
+FLR-001,Floors,Concrete Slab,200mm,L1,180 min,AST-006,Concrete,Ground floor,Acme,,,
+CEIL-001,Ceilings,Gypsum Ceiling,600x600,L3,30 min,AST-007,Generic,Corridor ceiling,,,
+DUCT-001,Ducts,Rectangular Duct,300x150,L2,60 min,AST-008,Steel,Supply air duct,AirCo,,300x150,
+PIPE-001,Pipes,Steel Pipe,DN50,L1,N/A,AST-009,Steel,Water riser,PlumbCo,,,50mm
+WALL-001,Walls,Brick Wall,215mm,L1,90 min,AST-010,Brick,External wall,Acme,,,
+WALL-003,Walls,Partition Wall,100mm,L9,45 min,AST-001,Plastic,,,
+FURN-001,Furniture,Desk,Office Desk,L1,N/A,AST-011,TBD,Office desk,,,
+LIFT-001,Vertical Transport,Elevator,Passenger Lift,L1,N/A,AST-012,Steel,Passenger lift,,,
+,Walls,   ,,  ,,,

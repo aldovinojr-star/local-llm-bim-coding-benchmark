@@ -1,0 +1,328 @@
+[2026-12-23 23:23:03][DEBUG] 23:23:03 Started · request 3 · input 7,042 · cached 0 · reuse ended: KV matched 32 tokens past the last state · effort absent · thinking off
+[2026-12-23 23:23:13][DEBUG] 23:23:13 Done · request 3 · input 7,042 · cached 0 · deduplicated 32 · output 495 · tools 12·a67e0e67 · TTFT 7.5s · 151.9 tok/s · 4.0 tok/cycle
+[2026-12-23 23:23:13][DEBUG] 23:23:13 Started · request 4 · input 1,151 · cached 0 · reuse ended: nothing matched · effort absent · thinking off
+[2026-12-23 23:23:14][DEBUG] 23:23:14 Done · request 4 · input 1,151 · cached 0 · output 8 · TTFT 1.2s · 138.4 tok/s · 3.5 tok/cycle
+[2026-12-23 23:23:14][DEBUG] 23:23:14 Started · request 5 · input 7,557 · cached 7,520 · reuse ended: prompt parts from the cache at 7,520 · effort absent · thinking off
+[2026-12-23 23:23:15][DEBUG] 23:23:15 Done · request 5 · input 7,557 · cached 7,520 · output 89 · tools 12·a67e0e67 · TTFT 0.1s · 112.3 tok/s · 2.9 tok/cycle
+[2026-12-23 23:23:15][DEBUG] 23:23:15 Started · request 6 · input 7,669 · cached 7,616 · reuse ended: prompt parts from the cache at 7,616 · effort absent · thinking off
+[2026-12-23 23:23:21][DEBUG] 23:23:21 Done · request 6 · input 7,669 · cached 7,616 · output 1,229 · tools 12·a67e0e67 · TTFT 0.1s · 210.4 tok/s · 5.9 tok/cycle
+[2026-12-23 23:23:21][DEBUG] 23:23:21 Started · request 7 · input 8,919 · cached 8,896 · reuse ended: prompt parts from the cache at 8,896 · effort absent · thinking off
+[2026-12-23 23:23:27][DEBUG] 23:23:27 Done · request 7 · input 8,919 · cached 8,896 · output 1,082 · tools 12·a67e0e67 · TTFT 0.1s · 179.2 tok/s · 5.1 tok/cycle
+[2026-12-23 23:23:28][DEBUG] 23:23:28 Started · request 8 · input 10,022 · cached 9,984 · reuse ended: prompt parts from the cache at 9,984 · effort absent · thinking off
+[2026-12-23 23:23:33][DEBUG] 23:23:33 Done · request 8 · input 10,022 · cached 9,984 · output 1,042 · tools 12·a67e0e67 · TTFT 0.1s · 183.6 tok/s · 5.2 tok/cycle
+[2026-12-23 23:23:33][DEBUG] 23:23:33 Started · request 9 · input 11,085 · cached 11,040 · reuse ended: prompt parts from the cache at 11,040 · effort absent · thinking off
+[2026-12-23 23:23:43][DEBUG] 23:23:43 Done · request 9 · input 11,085 · cached 11,040 · output 1,807 · tools 12·a67e0e67 · TTFT 0.1s · 196.7 tok/s · 5.6 tok/cycle
+[2026-12-23 23:23:43][DEBUG] 23:23:43 Started · request 10 · input 12,914 · cached 12,864 · reuse ended: prompt parts from the cache at 12,864 · effort absent · thinking off
+[2026-12-23 23:23:47][DEBUG] 23:23:47 Done · request 10 · input 12,914 · cached 12,864 · output 799 · tools 12·a67e0e67 · TTFT 0.1s · 185.1 tok/s · 5.2 tok/cycle
+[2026-12-23 23:23:47][DEBUG] 23:23:47 Started · request 11 · input 13,734 · cached 12,896 · reuse ended: KV matched 64 tokens past the last state · effort absent · thinking off
+[2026-12-23 23:23:54][DEBUG] 23:23:54 Done · request 11 · input 13,734 · cached 12,896 · deduplicated 64 · output 1,075 · tools 12·a67e0e67 · TTFT 0.9s · 169.2 tok/s · 4.6 tok/cycle
+[2026-12-23 23:23:54][DEBUG] 23:23:54 Started · request 12 · input 14,830 · cached 14,784 · reuse ended: prompt parts from the cache at 14,784 · effort absent · thinking off
+[2026-12-23 23:23:55][DEBUG] 23:23:55 Done · request 12 · input 14,830 · cached 14,784 · output 54 · tools 12·a67e0e67 · TTFT 0.1s · 125.2 tok/s · 3.8 tok/cycle
+[2026-12-23 23:23:55][DEBUG] 23:23:55 Started · request 13 · input 14,908 · cached 14,880 · reuse ended: prompt parts from the cache at 14,880 · effort absent · thinking off
+[2026-12-23 23:23:57][DEBUG] 23:23:57 Done · request 13 · input 14,908 · cached 14,880 · output 324 · tools 12·a67e0e67 · TTFT 0.1s · 166.9 tok/s · 5.4 tok/cycle
+[2026-12-23 23:23:57][DEBUG] 23:23:57 Started · request 14 · input 15,255 · cached 15,200 · reuse ended: prompt parts from the cache at 15,200 · effort absent · thinking off
+[2026-12-23 23:24:05][DEBUG] 23:24:05 Done · request 14 · input 15,255 · cached 15,200 · output 1,603 · tools 12·a67e0e67 · TTFT 0.1s · 196.7 tok/s · 6.2 tok/cycle
+[2026-12-23 23:24:05][DEBUG] 23:24:05 Started · request 15 · input 16,882 · cached 16,832 · reuse ended: prompt parts from the cache at 16,832 · effort absent · thinking off
+[2026-12-23 23:24:12][DEBUG] 23:24:12 Done · request 15 · input 16,882 · cached 16,832 · output 984 · tools 12·a67e0e67 · TTFT 0.1s · 160.0 tok/s · 4.6 tok/cycle
+[2026-12-23 23:24:12][DEBUG] 23:24:12 Started · request 16 · input 17,889 · cached 17,856 · reuse ended: prompt parts from the cache at 17,856 · effort absent · thinking off
+[2026-12-23 23:24:26][DEBUG] 23:24:26 Done · request 16 · input 17,889 · cached 17,856 · output 3,351 · tools 12·a67e0e67 · TTFT 0.1s · 231.2 tok/s · 8.0 tok/cycle
+[2026-12-23 23:24:26][DEBUG] 23:24:26 Started · request 17 · input 21,262 · cached 17,856 · reuse ended: KV matched 2,656 tokens past the last state · effort absent · thinking off
+[2026-12-23 23:24:38][DEBUG] 23:24:38 Done · request 17 · input 21,262 · cached 17,856 · deduplicated 2,656 · output 1,645 · tools 12·a67e0e67 · TTFT 3.6s · 216.8 tok/s · 7.3 tok/cycle
+[2026-12-23 23:24:38][DEBUG] 23:24:38 Started · request 18 · input 22,931 · cached 22,880 · reuse ended: prompt parts from the cache at 22,880 · effort absent · thinking off
+[2026-12-23 23:24:42][DEBUG] 23:24:42 Done · request 18 · input 22,931 · cached 22,880 · output 803 · tools 12·a67e0e67 · TTFT 0.1s · 179.3 tok/s · 5.5 tok/cycle
+[2026-12-23 23:24:42][DEBUG] 23:24:42 Started · request 19 · input 23,757 · cached 23,712 · reuse ended: prompt parts from the cache at 23,712 · effort absent · thinking off
+[2026-12-23 23:24:47][DEBUG] 23:24:47 Done · request 19 · input 23,757 · cached 23,712 · output 1,597 · tools 12·a67e0e67 · TTFT 0.1s · 329.7 tok/s · 14.2 tok/cycle
+[2026-12-23 23:24:47][DEBUG] 23:24:47 Started · request 20 · input 25,379 · cached 25,344 · reuse ended: prompt parts from the cache at 25,344 · effort absent · thinking off
+[2026-12-23 23:25:00][DEBUG] 23:25:00 Done · request 20 · input 25,379 · cached 25,344 · output 2,086 · tools 12·a67e0e67 · TTFT 0.1s · 161.0 tok/s · 4.5 tok/cycle
+[2026-12-23 23:25:00][DEBUG] 23:25:00 Started · request 21 · input 27,483 · cached 27,456 · reuse ended: prompt parts from the cache at 27,456 · effort absent · thinking off
+[2026-12-23 23:25:02][DEBUG] 23:25:02 Done · request 21 · input 27,483 · cached 27,456 · output 217 · tools 12·a67e0e67 · TTFT 0.1s · 151.3 tok/s · 4.2 tok/cycle
+[2026-12-23 23:25:02][DEBUG] 23:25:02 Started · request 22 · input 27,720 · cached 27,680 · reuse ended: prompt parts from the cache at 27,680 · effort absent · thinking off
+[2026-12-23 23:25:03][DEBUG] 23:25:03 Done · request 22 · input 27,720 · cached 27,680 · output 199 · tools 12·a67e0e67 · TTFT 0.1s · 199.0 tok/s · 6.2 tok/cycle
+[2026-12-23 23:25:03][DEBUG] 23:25:03 Started · request 23 · input 27,944 · cached 27,904 · reuse ended: prompt parts from the cache at 27,904 · effort absent · thinking off
+[2026-12-23 23:25:04][DEBUG] 23:25:04 Done · request 23 · input 27,944 · cached 27,904 · output 208 · tools 12·a67e0e67 · TTFT 0.1s · 178.4 tok/s · 5.9 tok/cycle
+[2026-12-23 23:25:04][DEBUG] 23:25:04 Started · request 24 · input 28,177 · cached 28,128 · reuse ended: prompt parts from the cache at 28,128 · effort absent · thinking off
+[2026-12-23 23:25:05][DEBUG] 23:25:05 Done · request 24 · input 28,177 · cached 28,128 · output 324 · tools 12·a67e0e67 · TTFT 0.1s · 307.8 tok/s · 13.5 tok/cycle
+[2026-12-23 23:25:05][DEBUG] 23:25:05 Started · request 25 · input 28,524 · cached 28,480 · reuse ended: prompt parts from the cache at 28,480 · effort absent · thinking off
+[2026-12-23 23:25:07][DEBUG] 23:25:07 Done · request 25 · input 28,524 · cached 28,480 · output 301 · tools 12·a67e0e67 · TTFT 0.1s · 183.9 tok/s · 7.0 tok/cycle
+[2026-12-23 23:25:07][DEBUG] 23:25:07 Started · request 26 · input 28,850 · cached 28,800 · reuse ended: prompt parts from the cache at 28,800 · effort absent · thinking off
+[2026-12-23 23:25:08][DEBUG] 23:25:08 Done · request 26 · input 28,850 · cached 28,800 · output 197 · tools 12·a67e0e67 · TTFT 0.1s · 201.6 tok/s · 7.8 tok/cycle
+[2026-12-23 23:25:08][DEBUG] 23:25:08 Started · request 27 · input 29,072 · cached 29,024 · reuse ended: prompt parts from the cache at 29,024 · effort absent · thinking off
+[2026-12-23 23:25:09][DEBUG] 23:25:09 Done · request 27 · input 29,072 · cached 29,024 · output 324 · tools 12·a67e0e67 · TTFT 0.1s · 347.5 tok/s · 15.4 tok/cycle
+[2026-12-23 23:25:09][DEBUG] 23:25:09 Started · request 28 · input 29,420 · cached 29,376 · reuse ended: prompt parts from the cache at 29,376 · effort absent · thinking off
+[2026-12-23 23:25:15][DEBUG] 23:25:15 Done · request 28 · input 29,420 · cached 29,376 · output 1,076 · tools 12·a67e0e67 · TTFT 0.1s · 189.9 tok/s · 6.3 tok/cycle
+[2026-12-23 23:25:15][DEBUG] 23:25:15 Started · request 29 · input 30,519 · cached 30,464 · reuse ended: prompt parts from the cache at 30,464 · effort absent · thinking off
+[2026-12-23 23:25:23][DEBUG] 23:25:23 Done · request 29 · input 30,519 · cached 30,464 · output 1,468 · tools 12·a67e0e67 · TTFT 0.1s · 203.3 tok/s · 6.7 tok/cycle
+[2026-12-23 23:25:23][DEBUG] 23:25:23 Started · request 30 · input 32,010 · cached 31,968 · reuse ended: prompt parts from the cache at 31,968 · effort absent · thinking off
+[2026-12-23 23:25:34][DEBUG] 23:25:34 Done · request 30 · input 32,010 · cached 31,968 · output 2,446 · tools 12·a67e0e67 · TTFT 0.1s · 217.8 tok/s · 7.6 tok/cycle
+[2026-12-23 23:25:34][DEBUG] 23:25:34 Started · request 31 · input 34,479 · cached 34,432 · reuse ended: prompt parts from the cache at 34,432 · effort absent · thinking off
+[2026-12-23 23:25:39][DEBUG] 23:25:39 Done · request 31 · input 34,479 · cached 34,432 · output 1,591 · tools 12·a67e0e67 · TTFT 0.1s · 310.7 tok/s · 13.4 tok/cycle
+[2026-12-23 23:25:39][DEBUG] 23:25:39 Started · request 32 · input 36,095 · cached 36,064 · reuse ended: prompt parts from the cache at 36,064 · effort absent · thinking off
+[2026-12-23 23:25:44][DEBUG] 23:25:44 Done · request 32 · input 36,095 · cached 36,064 · output 1,159 · tools 12·a67e0e67 · TTFT 0.1s · 269.2 tok/s · 10.9 tok/cycle
+[2026-12-23 23:25:44][DEBUG] 23:25:44 Started · request 33 · input 37,278 · cached 37,248 · reuse ended: prompt parts from the cache at 37,248 · effort absent · thinking off
+[2026-12-23 23:25:59][DEBUG] 23:25:59 Done · request 33 · input 37,278 · cached 37,248 · output 4,576 · tools 12·a67e0e67 · TTFT 0.1s · 299.9 tok/s · 12.8 tok/cycle
+[2026-12-23 23:25:59][DEBUG] 23:25:59 Started · request 34 · input 41,878 · cached 41,824 · reuse ended: prompt parts from the cache at 41,824 · effort absent · thinking off
+[2026-12-23 23:26:04][DEBUG] 23:26:04 Done · request 34 · input 41,878 · cached 41,824 · output 1,254 · tools 12·a67e0e67 · TTFT 0.1s · 282.6 tok/s · 11.8 tok/cycle
+[2026-12-23 23:26:04][DEBUG] 23:26:04 Started · request 35 · input 43,156 · cached 43,104 · reuse ended: prompt parts from the cache at 43,104 · effort absent · thinking off
+[2026-12-23 23:26:11][DEBUG] 23:26:11 Done · request 35 · input 43,156 · cached 43,104 · output 2,446 · tools 12·a67e0e67 · TTFT 0.1s · 336.4 tok/s · 14.9 tok/cycle
+[2026-12-23 23:26:11][DEBUG] 23:26:11 Started · request 36 · input 45,626 · cached 45,600 · reuse ended: prompt parts from the cache at 45,600 · effort absent · thinking off
+[2026-12-23 23:26:15][DEBUG] 23:26:15 Done · request 36 · input 45,626 · cached 45,600 · output 1,468 · tools 12·a67e0e67 · TTFT 0.1s · 351.0 tok/s · 15.8 tok/cycle
+[2026-12-23 23:26:15][DEBUG] 23:26:15 Started · request 37 · input 47,118 · cached 47,072 · reuse ended: prompt parts from the cache at 47,072 · effort absent · thinking off
+[2026-12-23 23:26:19][DEBUG] 23:26:19 Done · request 37 · input 47,118 · cached 47,072 · output 1,076 · tools 12·a67e0e67 · TTFT 0.1s · 348.2 tok/s · 15.6 tok/cycle
+[2026-12-23 23:26:19][DEBUG] 23:26:19 Started · request 38 · input 48,218 · cached 48,192 · reuse ended: prompt parts from the cache at 48,192 · effort absent · thinking off
+[2026-12-23 23:26:22][DEBUG] 23:26:22 Done · request 38 · input 48,218 · cached 48,192 · output 1,159 · tools 12·a67e0e67 · TTFT 0.1s · 332.5 tok/s · 15.4 tok/cycle
+[2026-12-23 23:26:22][DEBUG] 23:26:22 Started · request 39 · input 49,401 · cached 49,376 · reuse ended: prompt parts from the cache at 49,376 · effort absent · thinking off
+[2026-12-23 23:26:36][DEBUG] 23:26:36 Done · request 39 · input 49,401 · cached 49,376 · output 4,576 · tools 12·a67e0e67 · TTFT 0.1s · 324.3 tok/s · 15.0 tok/cycle
+[2026-12-23 23:26:36][DEBUG] 23:26:36 Started · request 40 · input 54,001 · cached 53,952 · reuse ended: prompt parts from the cache at 53,952 · effort absent · thinking off
+[2026-12-23 23:26:41][DEBUG] 23:26:41 Done · request 40 · input 54,001 · cached 53,952 · output 1,591 · tools 12·a67e0e67 · TTFT 0.1s · 328.6 tok/s · 15.3 tok/cycle
+[2026-12-23 23:26:41][DEBUG] 23:26:41 Started · request 41 · input 55,617 · cached 55,584 · reuse ended: prompt parts from the cache at 55,584 · effort absent · thinking off
+[2026-12-23 23:26:45][DEBUG] 23:26:45 Done · request 41 · input 55,617 · cached 55,584 · output 1,254 · tools 12·a67e0e67 · TTFT 0.1s · 318.7 tok/s · 14.7 tok/cycle
+[2026-12-23 23:26:46][DEBUG] 23:26:46 Started · request 42 · input 56,895 · cached 56,864 · reuse ended: prompt parts from the cache at 56,864 · effort absent · thinking off
+[2026-12-23 23:26:53][DEBUG] 23:26:53 Done · request 42 · input 56,895 · cached 56,864 · output 2,446 · tools 12·a67e0e67 · TTFT 0.1s · 329.8 tok/s · 15.2 tok/cycle
+[2026-12-23 23:26:53][DEBUG] 23:26:53 Started · request 43 · input 59,365 · cached 59,328 · reuse ended: prompt parts from the cache at 59,328 · effort absent · thinking off
+[2026-12-23 23:26:57][DEBUG] 23:26:57 Done · request 43 · input 59,365 · cached 59,328 · output 1,468 · tools 12·a67e0e67 · TTFT 0.1s · 344.5 tok/s · 15.9 tok/cycle
+[2026-12-23 23:26:57][DEBUG] 23:26:57 Started · request 44 · input 57,480 · cached 56,864 · reuse ended: prompt parts from the cache at 56,864 · effort absent · thinking off
+[2026-12-23 23:27:07][DEBUG] 23:27:07 Done · request 44 · input 57,480 · cached 56,864 · output 1,336 · tools 12·a67e0e67 · TTFT 0.9s · 153.1 tok/s · 4.3 tok/cycle
+[2026-12-23 23:27:07][DEBUG] 23:27:07 Started · request 45 · input 60,857 · cached 60,832 · reuse ended: prompt parts from the cache at 60,832 · effort absent · thinking off
+[2026-12-23 23:27:10][DEBUG] 23:27:10 Done · request 45 · input 60,857 · cached 60,832 · output 1,076 · tools 12·a67e0e67 · TTFT 0.1s · 334.3 tok/s · 15.8 tok/cycle
+[2026-12-23 23:27:10][DEBUG] 23:27:10 Started · request 46 · input 61,957 · cached 61,920 · reuse ended: prompt parts from the cache at 61,920 · effort absent · thinking off
+[2026-12-23 23:27:14][DEBUG] 23:27:14 Done · request 46 · input 61,957 · cached 61,920 · output 1,159 · tools 12·a67e0e67 · TTFT 0.1s · 336.4 tok/s · 15.6 tok/cycle
+[2026-12-23 23:27:14][DEBUG] 23:27:14 Started · request 47 · input 63,140 · cached 63,104 · reuse ended: prompt parts from the cache at 63,104 · effort absent · thinking off
+[2026-12-23 23:27:28][DEBUG] 23:27:28 Done · request 47 · input 63,140 · cached 63,104 · output 4,576 · tools 12·a67e0e67 · TTFT 0.1s · 330.7 tok/s · 15.0 tok/cycle
+[2026-12-23 23:27:28][DEBUG] 23:27:28 Started · request 48 · input 67,740 · cached 67,712 · reuse ended: prompt parts from the cache at 67,712 · effort absent · thinking off
+[2026-12-23 23:27:33][DEBUG] 23:27:33 Done · request 48 · input 67,740 · cached 67,712 · output 1,591 · tools 12·a67e0e67 · TTFT 0.1s · 340.4 tok/s · 15.4 tok/cycle
+[2026-12-23 23:27:33][DEBUG] 23:27:33 Started · request 49 · input 69,356 · cached 69,312 · reuse ended: prompt parts from the cache at 69,312 · effort absent · thinking off
+[2026-12-23 23:27:37][DEBUG] 23:27:37 Done · request 49 · input 69,356 · cached 69,312 · output 1,254 · tools 12·a67e0e67 · TTFT 0.1s · 326.2 tok/s · 14.7 tok/cycle
+[2026-12-23 23:27:37][DEBUG] 23:27:37 Started · request 50 · input 70,634 · cached 70,592 · reuse ended: prompt parts from the cache at 70,592 · effort absent · thinking off
+[2026-12-23 23:27:44][DEBUG] 23:27:44 Done · request 50 · input 70,634 · cached 70,592 · output 2,446 · tools 12·a67e0e67 · TTFT 0.1s · 343.3 tok/s · 15.2 tok/cycle
+[2026-12-23 23:27:44][DEBUG] 23:27:44 Started · request 51 · input 73,104 · cached 73,056 · reuse ended: prompt parts from the cache at 73,056 · effort absent · thinking off
+[2026-12-23 23:27:48][DEBUG] 23:27:48 Done · request 51 · input 73,104 · cached 73,056 · output 1,468 · tools 12·a67e0e67 · TTFT 0.1s · 355.5 tok/s · 15.9 tok/cycle
+[2026-12-23 23:27:48][DEBUG] 23:27:48 Started · request 52 · input 74,596 · cached 74,560 · reuse ended: prompt parts from the cache at 74,560 · effort absent · thinking off
+[2026-12-23 23:27:51][DEBUG] 23:27:51 Done · request 52 · input 74,596 · cached 74,560 · output 1,076 · tools 12·a67e0e67 · TTFT 0.1s · 352.7 tok/s · 15.8 tok/cycle
+[2026-12-23 23:27:51][DEBUG] 23:27:51 Started · request 53 · input 75,696 · cached 75,648 · reuse ended: prompt parts from the cache at 75,648 · effort absent · thinking off
+[2026-12-23 23:27:55][DEBUG] 23:27:55 Done · request 53 · input 75,696 · cached 75,648 · output 1,159 · tools 12·a67e0e67 · TTFT 0.1s · 343.0 tok/s · 15.6 tok/cycle
+[2026-12-23 23:27:55][DEBUG] 23:27:55 Started · request 54 · input 76,879 · cached 76,832 · reuse ended: prompt parts from the cache at 76,832 · effort absent · thinking off
+[2026-12-23 23:28:09][DEBUG] 23:28:09 Done · request 54 · input 76,879 · cached 76,832 · output 4,576 · tools 12·a67e0e67 · TTFT 0.1s · 342.0 tok/s · 15.0 tok/cycle
+[2026-12-23 23:28:09][DEBUG] 23:28:09 Started · request 55 · input 81,479 · cached 81,440 · reuse ended: prompt parts from the cache at 81,440 · effort absent · thinking off
+[2026-12-23 23:28:13][DEBUG] 23:28:13 Done · request 55 · input 81,479 · cached 81,440 · output 1,591 · tools 12·a67e0e67 · TTFT 0.1s · 347.3 tok/s · 15.4 tok/cycle
+[2026-12-23 23:28:13][DEBUG] 23:28:13 Started · request 56 · input 83,095 · cached 83,040 · reuse ended: prompt parts from the cache at 83,040 · effort absent · thinking off
+[2026-12-23 23:28:17][DEBUG] 23:28:17 Done · request 56 · input 83,095 · cached 83,040 · output 1,254 · tools 12·a67e0e67 · TTFT 0.1s · 329.4 tok/s · 14.7 tok/cycle
+[2026-12-23 23:28:17][DEBUG] 23:28:17 Started · request 57 · input 84,373 · cached 84,320 · reuse ended: prompt parts from the cache at 84,320 · effort absent · thinking off
+[2026-12-23 23:28:24][DEBUG] 23:28:24 Done · request 57 · input 84,373 · cached 84,320 · output 2,446 · tools 12·a67e0e67 · TTFT 0.1s · 346.8 tok/s · 15.2 tok/cycle
+[2026-12-23 23:28:25][DEBUG] 23:28:25 Started · request 58 · input 86,843 · cached 86,816 · reuse ended: prompt parts from the cache at 86,816 · effort absent · thinking off
+[2026-12-23 23:28:29][DEBUG] 23:28:29 Done · request 58 · input 86,843 · cached 86,816 · output 1,468 · tools 12·a67e0e67 · TTFT 0.1s · 360.7 tok/s · 15.9 tok/cycle
+[2026-12-23 23:28:29][DEBUG] 23:28:29 Started · request 59 · input 88,335 · cached 88,288 · reuse ended: prompt parts from the cache at 88,288 · effort absent · thinking off
+[2026-12-23 23:28:32][DEBUG] 23:28:32 Done · request 59 · input 88,335 · cached 88,288 · output 1,076 · tools 12·a67e0e67 · TTFT 0.1s · 353.9 tok/s · 15.8 tok/cycle
+[2026-12-23 23:28:32][DEBUG] 23:28:32 Started · request 60 · input 89,435 · cached 89,408 · reuse ended: prompt parts from the cache at 89,408 · effort absent · thinking off
+[2026-12-23 23:28:35][DEBUG] 23:28:35 Done · request 60 · input 89,435 · cached 89,408 · output 1,159 · tools 12·a67e0e67 · TTFT 0.1s · 344.8 tok/s · 15.6 tok/cycle
+[2026-12-23 23:28:35][DEBUG] 23:28:35 Started · request 61 · input 90,618 · cached 90,592 · reuse ended: prompt parts from the cache at 90,592 · effort absent · thinking off
+[2026-12-23 23:28:49][DEBUG] 23:28:49 Done · request 61 · input 90,618 · cached 90,592 · output 4,576 · tools 12·a67e0e67 · TTFT 0.1s · 348.0 tok/s · 15.0 tok/cycle
+[2026-12-23 23:28:49][DEBUG] 23:28:49 Started · request 62 · input 95,218 · cached 95,168 · reuse ended: prompt parts from the cache at 95,168 · effort absent · thinking off
+[2026-12-23 23:28:53][DEBUG] 23:28:53 Done · request 62 · input 95,218 · cached 95,168 · output 1,591 · tools 12·a67e0e67 · TTFT 0.1s · 349.6 tok/s · 15.4 tok/cycle
+[2026-12-23 23:28:53][DEBUG] 23:28:53 Started · request 63 · input 96,834 · cached 96,800 · reuse ended: prompt parts from the cache at 96,800 · effort absent · thinking off
+[2026-12-23 23:28:57][DEBUG] 23:28:57 Done · request 63 · input 96,834 · cached 96,800 · output 1,254 · tools 12·a67e0e67 · TTFT 0.1s · 334.5 tok/s · 14.7 tok/cycle
+[2026-12-23 23:28:57][DEBUG] 23:28:57 Started · request 64 · input 95,803 · cached 95,200 · reuse ended: prompt parts from the cache at 95,200 · effort absent · thinking off
+[2026-12-23 23:29:07][DEBUG] 23:29:07 Done · request 64 · input 95,803 · cached 95,200 · output 1,349 · tools 12·a67e0e67 · TTFT 0.7s · 152.4 tok/s · 4.5 tok/cycle
+[2026-12-23 23:29:07][DEBUG] 23:29:07 Started · request 65 · input 98,112 · cached 98,080 · reuse ended: prompt parts from the cache at 98,080 · effort absent · thinking off
+[2026-12-23 23:29:14][DEBUG] 23:29:14 Done · request 65 · input 98,112 · cached 98,080 · output 2,446 · tools 12·a67e0e67 · TTFT 0.1s · 348.0 tok/s · 15.2 tok/cycle
+[2026-12-23 23:29:14][DEBUG] 23:29:14 Started · request 66 · input 100,582 · cached 100,544 · reuse ended: prompt parts from the cache at 100,544 · effort absent · thinking off
+[2026-12-23 23:29:18][DEBUG] 23:29:18 Done · request 66 · input 100,582 · cached 100,544 · output 1,468 · tools 12·a67e0e67 · TTFT 0.1s · 359.8 tok/s · 15.9 tok/cycle
+[2026-12-23 23:29:18][DEBUG] 23:29:18 Started · request 67 · input 102,074 · cached 102,048 · reuse ended: prompt parts from the cache at 102,048 · effort absent · thinking off
+[2026-12-23 23:29:21][DEBUG] 23:29:21 Done · request 67 · input 102,074 · cached 102,048 · output 1,076 · tools 12·a67e0e67 · TTFT 0.1s · 356.1 tok/s · 15.8 tok/cycle
+[2026-12-23 23:29:21][DEBUG] 23:29:21 Started · request 68 · input 103,174 · cached 103,136 · reuse ended: prompt parts from the cache at 103,136 · effort absent · thinking off
+[2026-12-23 23:29:25][DEBUG] 23:29:25 Done · request 68 · input 103,174 · cached 103,136 · output 1,159 · tools 12·a67e0e67 · TTFT 0.1s · 346.9 tok/s · 15.6 tok/cycle
+[2026-12-23 23:29:25][DEBUG] 23:29:25 Started · request 69 · input 104,357 · cached 104,320 · reuse ended: prompt parts from the cache at 104,320 · effort absent · thinking off
+[2026-12-23 23:29:38][DEBUG] 23:29:38 Done · request 69 · input 104,357 · cached 104,320 · output 4,576 · tools 12·a67e0e67 · TTFT 0.1s · 349.4 tok/s · 15.0 tok/cycle
+[2026-12-23 23:29:38][DEBUG] 23:29:38 Started · request 70 · input 108,957 · cached 108,928 · reuse ended: prompt parts from the cache at 108,928 · effort absent · thinking off
+[2026-12-23 23:29:43][DEBUG] 23:29:43 Done · request 70 · input 108,957 · cached 108,928 · output 1,591 · tools 12·a67e0e67 · TTFT 0.1s · 350.2 tok/s · 15.4 tok/cycle
+[2026-12-23 23:29:43][DEBUG] 23:29:43 Started · request 71 · input 110,573 · cached 110,528 · reuse ended: prompt parts from the cache at 110,528 · effort absent · thinking off
+[2026-12-23 23:29:47][DEBUG] 23:29:47 Done · request 71 · input 110,573 · cached 110,528 · output 1,254 · tools 12·a67e0e67 · TTFT 0.1s · 332.8 tok/s · 14.7 tok/cycle
+[2026-12-23 23:29:47][DEBUG] 23:29:47 Started · request 72 · input 25,420 · cached 6,336 · reuse ended: prompt parts from the cache at 6,336 · effort absent · thinking off
+[2026-12-23 23:30:25][DEBUG] 23:30:25 Done · request 72 · input 25,420 · cached 6,336 · output 4,576 · tools 12·a67e0e67 · TTFT 20.1s · 251.4 tok/s · 9.4 tok/cycle
+[2026-12-23 23:30:25][DEBUG] 23:30:25 Started · request 73 · input 30,020 · cached 29,984 · reuse ended: prompt parts from the cache at 29,984 · effort absent · thinking off
+[2026-12-23 23:30:30][DEBUG] 23:30:30 Done · request 73 · input 30,020 · cached 29,984 · output 1,076 · tools 12·a67e0e67 · TTFT 0.1s · 211.6 tok/s · 7.7 tok/cycle
+[2026-12-23 23:30:30][DEBUG] 23:30:30 Started · request 74 · input 31,120 · cached 31,072 · reuse ended: prompt parts from the cache at 31,072 · effort absent · thinking off
+[2026-12-23 23:30:38][DEBUG] 23:30:38 Done · request 74 · input 31,120 · cached 31,072 · output 1,591 · tools 12·a67e0e67 · TTFT 0.1s · 214.9 tok/s · 7.9 tok/cycle
+[2026-12-23 23:30:38][DEBUG] 23:30:38 Started · request 75 · input 32,736 · cached 32,704 · reuse ended: prompt parts from the cache at 32,704 · effort absent · thinking off
+[2026-12-23 23:30:44][DEBUG] 23:30:44 Done · request 75 · input 32,736 · cached 32,704 · output 1,254 · tools 12·a67e0e67 · TTFT 0.1s · 216.8 tok/s · 7.7 tok/cycle
+[2026-12-23 23:30:44][DEBUG] 23:30:44 Started · request 76 · input 34,014 · cached 33,984 · reuse ended: prompt parts from the cache at 33,984 · effort absent · thinking off
+[2026-12-23 23:30:55][DEBUG] 23:30:55 Done · request 76 · input 34,014 · cached 33,984 · output 2,446 · tools 12·a67e0e67 · TTFT 0.1s · 228.0 tok/s · 8.8 tok/cycle
+[2026-12-23 23:30:55][DEBUG] 23:30:55 Started · request 77 · input 36,484 · cached 36,448 · reuse ended: prompt parts from the cache at 36,448 · effort absent · thinking off
+[2026-12-23 23:31:02][DEBUG] 23:31:02 Done · request 77 · input 36,484 · cached 36,448 · output 1,468 · tools 12·a67e0e67 · TTFT 0.1s · 200.0 tok/s · 7.3 tok/cycle
+[2026-12-23 23:31:02][DEBUG] 23:31:02 Started · request 78 · input 37,976 · cached 37,920 · reuse ended: prompt parts from the cache at 37,920 · effort absent · thinking off
+[2026-12-23 23:31:08][DEBUG] 23:31:08 Done · request 78 · input 37,976 · cached 37,920 · output 1,159 · tools 12·a67e0e67 · TTFT 0.1s · 190.0 tok/s · 6.9 tok/cycle
+[2026-12-23 23:31:08][DEBUG] 23:31:08 Started · request 79 · input 39,159 · cached 39,104 · reuse ended: prompt parts from the cache at 39,104 · effort absent · thinking off
+[2026-12-23 23:31:18][DEBUG] 23:31:18 Done · request 79 · input 39,159 · cached 39,104 · output 1,880 · tools 12·a67e0e67 · TTFT 0.1s · 205.6 tok/s · 6.9 tok/cycle
+[2026-12-23 23:31:18][DEBUG] 23:31:18 Started · request 80 · input 41,064 · cached 41,024 · reuse ended: prompt parts from the cache at 41,024 · effort absent · thinking off
+[2026-12-23 23:31:18][DEBUG] 23:31:18 Done · request 80 · input 41,064 · cached 41,024 · output 52 · tools 12·a67e0e67 · TTFT 0.1s · 105.1 tok/s · 3.2 tok/cycle
+[2026-12-23 23:31:18][DEBUG] 23:31:18 Started · request 81 · input 41,141 · cached 41,088 · reuse ended: prompt parts from the cache at 41,088 · effort absent · thinking off
+[2026-12-23 23:31:27][DEBUG] 23:31:27 Done · request 81 · input 41,141 · cached 41,088 · output 1,259 · tools 12·a67e0e67 · TTFT 0.1s · 139.6 tok/s · 3.8 tok/cycle
+[2026-12-23 23:31:27][DEBUG] 23:31:27 Started · request 82 · input 42,419 · cached 42,368 · reuse ended: prompt parts from the cache at 42,368 · effort absent · thinking off
+[2026-12-23 23:31:30][DEBUG] 23:31:30 Done · request 82 · input 42,419 · cached 42,368 · output 339 · tools 12·a67e0e67 · TTFT 0.1s · 142.2 tok/s · 3.7 tok/cycle
+[2026-12-23 23:31:30][DEBUG] 23:31:30 Started · request 83 · input 42,779 · cached 42,752 · reuse ended: prompt parts from the cache at 42,752 · effort absent · thinking off
+[2026-12-23 23:31:31][DEBUG] 23:31:31 Done · request 83 · input 42,779 · cached 42,752 · output 305 · tools 12·a67e0e67 · TTFT 0.1s · 246.7 tok/s · 8.9 tok/cycle
+[2026-12-23 23:31:31][DEBUG] 23:31:31 Started · request 84 · input 43,108 · cached 43,072 · reuse ended: prompt parts from the cache at 43,072 · effort absent · thinking off
+[2026-12-23 23:31:32][DEBUG] 23:31:32 Done · request 84 · input 43,108 · cached 43,072 · output 64 · tools 12·a67e0e67 · TTFT 0.1s · 129.8 tok/s · 4.2 tok/cycle
+[2026-12-23 23:31:32][DEBUG] 23:31:32 Started · request 85 · input 43,196 · cached 43,168 · reuse ended: prompt parts from the cache at 43,168 · effort absent · thinking off
+[2026-12-23 23:31:36][DEBUG] 23:31:36 Done · request 85 · input 43,196 · cached 43,168 · output 915 · tools 12·a67e0e67 · TTFT 0.1s · 213.4 tok/s · 6.5 tok/cycle
+[2026-12-23 23:31:36][DEBUG] 23:31:36 Started · request 86 · input 44,133 · cached 44,096 · reuse ended: prompt parts from the cache at 44,096 · effort absent · thinking off
+[2026-12-23 23:31:39][DEBUG] 23:31:39 Done · request 86 · input 44,133 · cached 44,096 · output 517 · tools 12·a67e0e67 · TTFT 0.1s · 188.7 tok/s · 5.5 tok/cycle
+[2026-12-23 23:31:39][DEBUG] 23:31:39 Started · request 87 · input 44,672 · cached 44,640 · reuse ended: prompt parts from the cache at 44,640 · effort absent · thinking off
+[2026-12-23 23:31:42][DEBUG] 23:31:42 Done · request 87 · input 44,672 · cached 44,640 · output 562 · tools 12·a67e0e67 · TTFT 0.1s · 193.7 tok/s · 5.6 tok/cycle
+[2026-12-23 23:31:42][DEBUG] 23:31:42 Started · request 88 · input 45,256 · cached 45,216 · reuse ended: prompt parts from the cache at 45,216 · effort absent · thinking off
+[2026-12-23 23:31:49][DEBUG] 23:31:49 Done · request 88 · input 45,256 · cached 45,216 · output 1,374 · tools 12·a67e0e67 · TTFT 0.1s · 193.9 tok/s · 5.7 tok/cycle
+[2026-12-23 23:31:49][DEBUG] 23:31:49 Started · request 89 · input 46,653 · cached 46,624 · reuse ended: prompt parts from the cache at 46,624 · effort absent · thinking off
+[2026-12-23 23:31:53][DEBUG] 23:31:53 Done · request 89 · input 46,653 · cached 46,624 · output 640 · tools 12·a67e0e67 · TTFT 0.1s · 171.1 tok/s · 5.2 tok/cycle
+[2026-12-23 23:31:53][DEBUG] 23:31:53 Started · request 90 · input 47,316 · cached 47,264 · reuse ended: prompt parts from the cache at 47,264 · effort absent · thinking off
+[2026-12-23 23:31:58][DEBUG] 23:31:58 Done · request 90 · input 47,316 · cached 47,264 · output 741 · tools 12·a67e0e67 · TTFT 0.1s · 171.5 tok/s · 5.1 tok/cycle
+[2026-12-23 23:31:58][DEBUG] 23:31:58 Started · request 91 · input 48,079 · cached 48,032 · reuse ended: prompt parts from the cache at 48,032 · effort absent · thinking off
+[2026-12-23 23:31:59][DEBUG] 23:31:59 Done · request 91 · input 48,079 · cached 48,032 · output 305 · tools 12·a67e0e67 · TTFT 0.1s · 292.9 tok/s · 12.2 tok/cycle
+[2026-12-23 23:31:59][DEBUG] 23:31:59 Started · request 92 · input 48,408 · cached 48,352 · reuse ended: prompt parts from the cache at 48,352 · effort absent · thinking off
+[2026-12-23 23:32:02][DEBUG] 23:32:02 Done · request 92 · input 48,408 · cached 48,352 · output 489 · tools 12·a67e0e67 · TTFT 0.1s · 154.1 tok/s · 4.2 tok/cycle
+[2026-12-23 23:32:02][DEBUG] 23:32:02 Started · request 93 · input 48,923 · cached 48,384 · reuse ended: KV matched 192 tokens past the last state · effort absent · thinking off
+[2026-12-23 23:32:05][DEBUG] 23:32:05 Done · request 93 · input 48,923 · cached 48,384 · deduplicated 192 · output 511 · tools 12·a67e0e67 · TTFT 0.6s · 244.9 tok/s · 8.9 tok/cycle
+[2026-12-23 23:32:05][DEBUG] 23:32:05 Started · request 94 · input 49,460 · cached 49,408 · reuse ended: prompt parts from the cache at 49,408 · effort absent · thinking off
+[2026-12-23 23:32:07][DEBUG] 23:32:07 Done · request 94 · input 49,460 · cached 49,408 · output 306 · tools 12·a67e0e67 · TTFT 0.1s · 202.9 tok/s · 7.1 tok/cycle
+[2026-12-23 23:32:07][DEBUG] 23:32:07 Started · request 95 · input 49,792 · cached 49,760 · reuse ended: prompt parts from the cache at 49,760 · effort absent · thinking off
+[2026-12-23 23:32:08][DEBUG] 23:32:08 Done · request 95 · input 49,792 · cached 49,760 · output 198 · tools 12·a67e0e67 · TTFT 0.1s · 201.5 tok/s · 7.6 tok/cycle
+[2026-12-23 23:32:08][DEBUG] 23:32:08 Started · request 96 · input 50,016 · cached 49,984 · reuse ended: prompt parts from the cache at 49,984 · effort absent · thinking off
+[2026-12-23 23:32:09][DEBUG] 23:32:09 Done · request 96 · input 50,016 · cached 49,984 · output 73 · tools 12·a67e0e67 · TTFT 0.1s · 102.8 tok/s · 2.9 tok/cycle
+[2026-12-23 23:32:09][DEBUG] 23:32:09 Started · request 97 · input 50,870 · cached 50,080 · reuse ended: prompt parts from the cache at 50,080 · effort absent · thinking off
+[2026-12-23 23:32:11][DEBUG] 23:32:11 Done · request 97 · input 50,870 · cached 50,080 · output 121 · tools 12·a67e0e67 · TTFT 0.9s · 154.0 tok/s · 4.8 tok/cycle
+[2026-12-23 23:32:11][DEBUG] 23:32:11 Started · request 98 · input 51,013 · cached 50,976 · reuse ended: prompt parts from the cache at 50,976 · effort absent · thinking off
+[2026-12-23 23:32:11][DEBUG] 23:32:11 Done · request 98 · input 51,013 · cached 50,976 · output 59 · tools 12·a67e0e67 · TTFT 0.1s · 204.9 tok/s · 8.3 tok/cycle
+[2026-12-23 23:32:12][DEBUG] 23:32:12 Started · request 99 · input 58,200 · cached 51,040 · reuse ended: prompt parts from the cache at 51,040 · effort absent · thinking off
+[2026-12-23 23:32:21][DEBUG] 23:32:21 Done · request 99 · input 58,200 · cached 51,040 · output 172 · tools 12·a67e0e67 · TTFT 7.9s · 167.2 tok/s · 5.7 tok/cycle
+[2026-12-23 23:32:21][DEBUG] 23:32:21 Started · request 100 · input 58,394 · cached 58,368 · reuse ended: prompt parts from the cache at 58,368 · effort absent · thinking off
+[2026-12-23 23:32:22][DEBUG] 23:32:22 Done · request 100 · input 58,394 · cached 58,368 · output 562 · tools 12·a67e0e67 · TTFT 0.1s · 327.1 tok/s · 14.0 tok/cycle
+[2026-12-23 23:32:22][DEBUG] 23:32:22 Started · request 101 · input 59,749 · cached 58,944 · reuse ended: prompt parts from the cache at 58,944 · effort absent · thinking off
+[2026-12-23 23:32:25][DEBUG] 23:32:25 Done · request 101 · input 59,749 · cached 58,944 · output 562 · tools 12·a67e0e67 · TTFT 1.0s · 344.5 tok/s · 15.2 tok/cycle
+[2026-12-23 23:32:25][DEBUG] 23:32:25 Started · request 102 · input 60,333 · cached 60,288 · reuse ended: prompt parts from the cache at 60,288 · effort absent · thinking off
+[2026-12-23 23:32:32][DEBUG] 23:32:32 Done · request 102 · input 60,333 · cached 60,288 · output 1,889 · tools 12·a67e0e67 · TTFT 0.1s · 290.1 tok/s · 10.9 tok/cycle
+[2026-12-23 23:32:32][DEBUG] 23:32:32 Started · request 103 · input 62,245 · cached 62,208 · reuse ended: prompt parts from the cache at 62,208 · effort absent · thinking off
+[2026-12-23 23:32:34][DEBUG] 23:32:34 Done · request 103 · input 62,245 · cached 62,208 · output 640 · tools 12·a67e0e67 · TTFT 0.1s · 361.6 tok/s · 16.0 tok/cycle
+[2026-12-23 23:32:34][DEBUG] 23:32:34 Started · request 104 · input 62,908 · cached 62,880 · reuse ended: prompt parts from the cache at 62,880 · effort absent · thinking off
+[2026-12-23 23:32:36][DEBUG] 23:32:36 Done · request 104 · input 62,908 · cached 62,880 · output 741 · tools 12·a67e0e67 · TTFT 0.1s · 352.5 tok/s · 15.7 tok/cycle
+[2026-12-23 23:32:36][DEBUG] 23:32:36 Started · request 105 · input 63,671 · cached 63,648 · reuse ended: prompt parts from the cache at 63,648 · effort absent · thinking off
+[2026-12-23 23:32:40][DEBUG] 23:32:40 Done · request 105 · input 63,671 · cached 63,648 · output 1,257 · tools 12·a67e0e67 · TTFT 0.1s · 328.6 tok/s · 14.3 tok/cycle
+[2026-12-23 23:32:40][DEBUG] 23:32:40 Started · request 106 · input 64,952 · cached 64,896 · reuse ended: prompt parts from the cache at 64,896 · effort absent · thinking off
+[2026-12-23 23:32:43][DEBUG] 23:32:43 Done · request 106 · input 64,952 · cached 64,896 · output 1,076 · tools 12·a67e0e67 · TTFT 0.1s · 352.9 tok/s · 15.6 tok/cycle
+[2026-12-23 23:32:43][DEBUG] 23:32:43 Started · request 107 · input 66,052 · cached 66,016 · reuse ended: prompt parts from the cache at 66,016 · effort absent · thinking off
+[2026-12-23 23:32:46][DEBUG] 23:32:46 Done · request 107 · input 66,052 · cached 66,016 · output 1,159 · tools 12·a67e0e67 · TTFT 0.1s · 348.5 tok/s · 15.6 tok/cycle
+[2026-12-23 23:32:46][DEBUG] 23:32:46 Started · request 108 · input 67,235 · cached 67,200 · reuse ended: prompt parts from the cache at 67,200 · effort absent · thinking off
+[2026-12-23 23:32:51][DEBUG] 23:32:51 Done · request 108 · input 67,235 · cached 67,200 · output 1,591 · tools 12·a67e0e67 · TTFT 0.1s · 344.0 tok/s · 15.3 tok/cycle
+[2026-12-23 23:32:51][DEBUG] 23:32:51 Started · request 109 · input 68,851 · cached 68,800 · reuse ended: prompt parts from the cache at 68,800 · effort absent · thinking off
+[2026-12-23 23:33:05][DEBUG] 23:33:05 Done · request 109 · input 68,851 · cached 68,800 · output 4,579 · tools 12·a67e0e67 · TTFT 0.1s · 333.6 tok/s · 14.8 tok/cycle
+[2026-12-23 23:33:05][DEBUG] 23:33:05 Started · request 110 · input 67,938 · cached 67,200 · reuse ended: prompt parts from the cache at 67,200 · effort absent · thinking off
+[2026-12-23 23:33:12][DEBUG] 23:33:12 Done · request 110 · input 67,938 · cached 67,200 · output 1,582 · tools 12·a67e0e67 · TTFT 0.9s · 280.9 tok/s · 10.2 tok/cycle
+[2026-12-23 23:33:12][DEBUG] 23:33:12 Started · request 111 · input 73,454 · cached 73,408 · reuse ended: prompt parts from the cache at 73,408 · effort absent · thinking off
+[2026-12-23 23:33:19][DEBUG] 23:33:19 Done · request 111 · input 73,454 · cached 73,408 · output 2,446 · tools 12·a67e0e67 · TTFT 0.1s · 339.5 tok/s · 15.0 tok/cycle
+[2026-12-23 23:33:19][DEBUG] 23:33:19 Started · request 112 · input 75,924 · cached 75,872 · reuse ended: prompt parts from the cache at 75,872 · effort absent · thinking off
+[2026-12-23 23:33:23][DEBUG] 23:33:23 Done · request 112 · input 75,924 · cached 75,872 · output 1,468 · tools 12·a67e0e67 · TTFT 0.1s · 355.2 tok/s · 15.9 tok/cycle
+[2026-12-23 23:33:23][DEBUG] 23:33:23 Started · request 113 · input 77,416 · cached 77,376 · reuse ended: prompt parts from the cache at 77,376 · effort absent · thinking off
+[2026-12-23 23:33:29][DEBUG] 23:33:29 Done · request 113 · input 77,416 · cached 77,376 · output 1,880 · tools 12·a67e0e67 · TTFT 0.1s · 349.4 tok/s · 15.3 tok/cycle
+[2026-12-23 23:33:29][DEBUG] 23:33:29 Started · request 114 · input 79,321 · cached 79,264 · reuse ended: prompt parts from the cache at 79,264 · effort absent · thinking off
+[2026-12-23 23:33:29][DEBUG] 23:33:29 Done · request 114 · input 79,321 · cached 79,264 · output 52 · tools 12·a67e0e67 · TTFT 0.1s · 295.5 tok/s · 12.8 tok/cycle
+[2026-12-23 23:33:29][DEBUG] 23:33:29 Started · request 115 · input 79,398 · cached 79,360 · reuse ended: prompt parts from the cache at 79,360 · effort absent · thinking off
+[2026-12-23 23:33:33][DEBUG] 23:33:33 Done · request 115 · input 79,398 · cached 79,360 · output 1,259 · tools 12·a67e0e67 · TTFT 0.1s · 366.4 tok/s · 15.7 tok/cycle
+[2026-12-23 23:33:33][DEBUG] 23:33:33 Started · request 116 · input 80,676 · cached 80,640 · reuse ended: prompt parts from the cache at 80,640 · effort absent · thinking off
+[2026-12-23 23:33:34][DEBUG] 23:33:34 Done · request 116 · input 80,676 · cached 80,640 · output 339 · tools 12·a67e0e67 · TTFT 0.1s · 358.5 tok/s · 15.4 tok/cycle
+[2026-12-23 23:33:34][DEBUG] 23:33:34 Started · request 117 · input 81,036 · cached 80,992 · reuse ended: prompt parts from the cache at 80,992 · effort absent · thinking off
+[2026-12-23 23:33:35][DEBUG] 23:33:35 Done · request 117 · input 81,036 · cached 80,992 · output 305 · tools 12·a67e0e67 · TTFT 0.1s · 354.0 tok/s · 15.2 tok/cycle
+[2026-12-23 23:33:35][DEBUG] 23:33:35 Started · request 118 · input 81,365 · cached 81,312 · reuse ended: prompt parts from the cache at 81,312 · effort absent · thinking off
+[2026-12-23 23:33:35][DEBUG] 23:33:35 Done · request 118 · input 81,365 · cached 81,312 · output 64 · tools 12·a67e0e67 · TTFT 0.1s · 355.1 tok/s · 15.8 tok/cycle
+[2026-12-23 23:33:35][DEBUG] 23:33:35 Started · request 119 · input 81,453 · cached 81,408 · reuse ended: prompt parts from the cache at 81,408 · effort absent · thinking off
+[2026-12-23 23:33:38][DEBUG] 23:33:38 Done · request 119 · input 81,453 · cached 81,408 · output 915 · tools 12·a67e0e67 · TTFT 0.1s · 362.1 tok/s · 15.8 tok/cycle
+[2026-12-23 23:33:38][DEBUG] 23:33:38 Started · request 120 · input 82,390 · cached 82,336 · reuse ended: prompt parts from the cache at 82,336 · effort absent · thinking off
+[2026-12-23 23:33:39][DEBUG] 23:33:39 Done · request 120 · input 82,390 · cached 82,336 · output 509 · tools 12·a67e0e67 · TTFT 0.1s · 344.9 tok/s · 14.9 tok/cycle
+[2026-12-23 23:33:39][DEBUG] 23:33:39 Started · request 121 · input 82,921 · cached 82,880 · reuse ended: prompt parts from the cache at 82,880 · effort absent · thinking off
+[2026-12-23 23:33:41][DEBUG] 23:33:41 Done · request 121 · input 82,921 · cached 82,880 · output 562 · tools 12·a67e0e67 · TTFT 0.1s · 353.9 tok/s · 15.6 tok/cycle
+[2026-12-23 23:33:41][DEBUG] 23:33:41 Started · request 122 · input 83,505 · cached 83,456 · reuse ended: prompt parts from the cache at 83,456 · effort absent · thinking off
+[2026-12-23 23:33:47][DEBUG] 23:33:47 Done · request 122 · input 83,505 · cached 83,456 · output 1,889 · tools 12·a67e0e67 · TTFT 0.1s · 358.5 tok/s · 15.7 tok/cycle
+[2026-12-23 23:33:47][DEBUG] 23:33:47 Started · request 123 · input 85,417 · cached 85,376 · reuse ended: prompt parts from the cache at 85,376 · effort absent · thinking off
+[2026-12-23 23:33:49][DEBUG] 23:33:49 Done · request 123 · input 85,417 · cached 85,376 · output 640 · tools 12·a67e0e67 · TTFT 0.1s · 361.1 tok/s · 16.0 tok/cycle
+[2026-12-23 23:33:49][DEBUG] 23:33:49 Started · request 124 · input 86,080 · cached 86,048 · reuse ended: prompt parts from the cache at 86,048 · effort absent · thinking off
+[2026-12-23 23:33:51][DEBUG] 23:33:51 Done · request 124 · input 86,080 · cached 86,048 · output 741 · tools 12·a67e0e67 · TTFT 0.1s · 355.9 tok/s · 15.7 tok/cycle
+[2026-12-23 23:33:51][DEBUG] 23:33:51 Started · request 125 · input 86,843 · cached 86,816 · reuse ended: prompt parts from the cache at 86,816 · effort absent · thinking off
+[2026-12-23 23:33:52][DEBUG] 23:33:52 Done · request 125 · input 86,843 · cached 86,816 · output 305 · tools 12·a67e0e67 · TTFT 0.1s · 348.6 tok/s · 15.2 tok/cycle
+[2026-12-23 23:33:52][DEBUG] 23:33:52 Started · request 126 · input 87,172 · cached 87,136 · reuse ended: prompt parts from the cache at 87,136 · effort absent · thinking off
+[2026-12-23 23:33:53][DEBUG] 23:33:53 Done · request 126 · input 87,172 · cached 87,136 · output 489 · tools 12·a67e0e67 · TTFT 0.1s · 366.3 tok/s · 15.7 tok/cycle
+[2026-12-23 23:33:53][DEBUG] 23:33:53 Started · request 127 · input 87,687 · cached 87,648 · reuse ended: prompt parts from the cache at 87,648 · effort absent · thinking off
+[2026-12-23 23:33:55][DEBUG] 23:33:55 Done · request 127 · input 87,687 · cached 87,648 · output 511 · tools 12·a67e0e67 · TTFT 0.1s · 361.2 tok/s · 15.9 tok/cycle
+[2026-12-23 23:33:55][DEBUG] 23:33:55 Started · request 128 · input 88,224 · cached 88,192 · reuse ended: prompt parts from the cache at 88,192 · effort absent · thinking off
+[2026-12-23 23:33:56][DEBUG] 23:33:56 Done · request 128 · input 88,224 · cached 88,192 · output 306 · tools 12·a67e0e67 · TTFT 0.1s · 350.3 tok/s · 15.2 tok/cycle
+[2026-12-23 23:33:56][DEBUG] 23:33:56 Started · request 129 · input 88,556 · cached 88,512 · reuse ended: prompt parts from the cache at 88,512 · effort absent · thinking off
+[2026-12-23 23:33:57][DEBUG] 23:33:57 Done · request 129 · input 88,556 · cached 88,512 · output 198 · tools 12·a67e0e67 · TTFT 0.1s · 348.2 tok/s · 15.2 tok/cycle
+[2026-12-23 23:33:57][DEBUG] 23:33:57 Started · request 130 · input 88,780 · cached 88,736 · reuse ended: prompt parts from the cache at 88,736 · effort absent · thinking off
+[2026-12-23 23:34:02][DEBUG] 23:34:02 Done · request 130 · input 88,780 · cached 88,736 · output 1,880 · tools 12·a67e0e67 · TTFT 0.1s · 347.9 tok/s · 15.2 tok/cycle
+[2026-12-23 23:34:02][DEBUG] 23:34:02 Started · request 131 · input 90,685 · cached 90,656 · reuse ended: prompt parts from the cache at 90,656 · effort absent · thinking off
+[2026-12-23 23:34:02][DEBUG] 23:34:02 Done · request 131 · input 90,685 · cached 90,656 · output 52 · tools 12·a67e0e67 · TTFT 0.1s · 296.0 tok/s · 12.8 tok/cycle
+[2026-12-23 23:34:02][DEBUG] 23:34:02 Started · request 132 · input 90,762 · cached 90,720 · reuse ended: prompt parts from the cache at 90,720 · effort absent · thinking off
+[2026-12-23 23:34:06][DEBUG] 23:34:06 Done · request 132 · input 90,762 · cached 90,720 · output 1,259 · tools 12·a67e0e67 · TTFT 0.1s · 364.5 tok/s · 15.7 tok/cycle
+[2026-12-23 23:34:06][DEBUG] 23:34:06 Started · request 133 · input 92,040 · cached 92,000 · reuse ended: prompt parts from the cache at 92,000 · effort absent · thinking off
+[2026-12-23 23:34:07][DEBUG] 23:34:07 Done · request 133 · input 92,040 · cached 92,000 · output 339 · tools 12·a67e0e67 · TTFT 0.1s · 354.2 tok/s · 15.4 tok/cycle
+[2026-12-23 23:34:07][DEBUG] 23:34:07 Started · request 134 · input 92,400 · cached 92,352 · reuse ended: prompt parts from the cache at 92,352 · effort absent · thinking off
+[2026-12-23 23:34:08][DEBUG] 23:34:08 Done · request 134 · input 92,400 · cached 92,352 · output 305 · tools 12·a67e0e67 · TTFT 0.1s · 348.5 tok/s · 15.2 tok/cycle
+[2026-12-23 23:34:08][DEBUG] 23:34:08 Started · request 135 · input 92,729 · cached 92,704 · reuse ended: prompt parts from the cache at 92,704 · effort absent · thinking off
+[2026-12-23 23:34:08][DEBUG] 23:34:08 Done · request 135 · input 92,729 · cached 92,704 · output 64 · tools 12·a67e0e67 · TTFT 0.1s · 357.3 tok/s · 15.8 tok/cycle
+[2026-12-23 23:34:09][DEBUG] 23:34:09 Started · request 136 · input 92,817 · cached 92,768 · reuse ended: prompt parts from the cache at 92,768 · effort absent · thinking off
+[2026-12-23 23:34:11][DEBUG] 23:34:11 Done · request 136 · input 92,817 · cached 92,768 · output 915 · tools 12·a67e0e67 · TTFT 0.1s · 359.0 tok/s · 15.8 tok/cycle
+[2026-12-23 23:34:11][DEBUG] 23:34:11 Started · request 137 · input 93,754 · cached 93,728 · reuse ended: prompt parts from the cache at 93,728 · effort absent · thinking off
+[2026-12-23 23:34:13][DEBUG] 23:34:13 Done · request 137 · input 93,754 · cached 93,728 · output 509 · tools 12·a67e0e67 · TTFT 0.1s · 361.6 tok/s · 15.9 tok/cycle
+[2026-12-23 23:34:13][DEBUG] 23:34:13 Started · request 138 · input 94,285 · cached 94,240 · reuse ended: prompt parts from the cache at 94,240 · effort absent · thinking off
+[2026-12-23 23:34:14][DEBUG] 23:34:14 Done · request 138 · input 94,285 · cached 94,240 · output 562 · tools 12·a67e0e67 · TTFT 0.1s · 354.1 tok/s · 15.6 tok/cycle
+[2026-12-23 23:34:15][DEBUG] 23:34:15 Started · request 139 · input 94,869 · cached 94,816 · reuse ended: prompt parts from the cache at 94,816 · effort absent · thinking off
+[2026-12-23 23:34:20][DEBUG] 23:34:20 Done · request 139 · input 94,869 · cached 94,816 · output 1,889 · tools 12·a67e0e67 · TTFT 0.1s · 356.7 tok/s · 15.7 tok/cycle
+[2026-12-23 23:34:20][DEBUG] 23:34:20 Started · request 140 · input 96,781 · cached 96,736 · reuse ended: prompt parts from the cache at 96,736 · effort absent · thinking off
+[2026-12-23 23:34:22][DEBUG] 23:34:22 Done · request 140 · input 96,781 · cached 96,736 · output 640 · tools 12·a67e0e67 · TTFT 0.1s · 360.3 tok/s · 16.0 tok/cycle
+[2026-12-23 23:34:22][DEBUG] 23:34:22 Started · request 141 · input 97,444 · cached 97,408 · reuse ended: prompt parts from the cache at 97,408 · effort absent · thinking off
+[2026-12-23 23:34:24][DEBUG] 23:34:24 Done · request 141 · input 97,444 · cached 97,408 · output 741 · tools 12·a67e0e67 · TTFT 0.1s · 352.0 tok/s · 15.7 tok/cycle
+[2026-12-23 23:34:24][DEBUG] 23:34:24 Started · request 142 · input 98,207 · cached 98,176 · reuse ended: prompt parts from the cache at 98,176 · effort absent · thinking off
+[2026-12-23 23:34:25][DEBUG] 23:34:25 Done · request 142 · input 98,207 · cached 98,176 · output 305 · tools 12·a67e0e67 · TTFT 0.1s · 346.5 tok/s · 15.2 tok/cycle
+[2026-12-23 23:34:25][DEBUG] 23:34:25 Started · request 143 · input 98,536 · cached 98,496 · reuse ended: prompt parts from the cache at 98,496 · effort absent · thinking off
+[2026-12-23 23:34:27][DEBUG] 23:34:27 Done · request 143 · input 98,536 · cached 98,496 · output 489 · tools 12·a67e0e67 · TTFT 0.1s · 362.0 tok/s · 15.7 tok/cycle
+[2026-12-23 23:34:27][DEBUG] 23:34:27 Started · request 144 · input 99,051 · cached 99,008 · reuse ended: prompt parts from the cache at 99,008 · effort absent · thinking off
+[2026-12-23 23:34:28][DEBUG] 23:34:28 Done · request 144 · input 99,051 · cached 99,008 · output 511 · tools 12·a67e0e67 · TTFT 0.1s · 362.7 tok/s · 15.9 tok/cycle
+[2026-12-23 23:34:28][DEBUG] 23:34:28 Started · request 145 · input 99,588 · cached 99,552 · reuse ended: prompt parts from the cache at 99,552 · effort absent · thinking off
+[2026-12-23 23:34:29][DEBUG] 23:34:29 Done · request 145 · input 99,588 · cached 99,552 · output 306 · tools 12·a67e0e67 · TTFT 0.1s · 348.5 tok/s · 15.2 tok/cycle
+[2026-12-23 23:34:29][DEBUG] 23:34:29 Started · request 146 · input 99,920 · cached 99,872 · reuse ended: prompt parts from the cache at 99,872 · effort absent · thinking off
+[2026-12-23 23:34:30][DEBUG] 23:34:30 Done · request 146 · input 99,920 · cached 99,872 · output 198 · tools 12·a67e0e67 · TTFT 0.1s · 348.1 tok/s · 15.2 tok/cycle
+[2026-12-23 23:34:30][DEBUG] 23:34:30 Started · request 147 · input 100,144 · cached 100,096 · reuse ended: prompt parts from the cache at 100,096 · effort absent · thinking off
+[2026-12-23 23:34:36][DEBUG] 23:34:36 Done · request 147 · input 100,144 · cached 100,096 · output 1,880 · tools 12·a67e0e67 · TTFT 0.1s · 351.0 tok/s · 15.3 tok/cycle
+[2026-12-23 23:34:36][DEBUG] 23:34:36 Started · request 148 · input 102,049 · cached 102,016 · reuse ended: prompt parts from the cache at 102,016 · effort absent · thinking off
+[2026-12-23 23:34:36][DEBUG] 23:34:36 Done · request 148 · input 102,049 · cached 102,016 · output 52 · tools 12·a67e0e67 · TTFT 0.1s · 292.1 tok/s · 12.8 tok/cycle
+[2026-12-23 23:34:36][DEBUG] 23:34:36 Started · request 149 · input 102,126 · cached 102,080 · reuse ended: prompt parts from the cache at 102,080 · effort absent · thinking off
+[2026-12-23 23:34:39][DEBUG] 23:34:39 Done · request 149 · input 102,126 · cached 102,080 · output 1,259 · tools 12·a67e0e67 · TTFT 0.1s · 363.0 tok/s · 15.7 tok/cycle
+[2026-12-23 23:34:40][DEBUG] 23:34:40 Started · request 150 · input 103,404 · cached 103,360 · reuse ended: prompt parts from the cache at 103,360 · effort absent · thinking off
+[2026-12-23 23:34:41][DEBUG] 23:34:41 Done · request 150 · input 103,404 · cached 103,360 · output 339 · tools 12·a67e0e67 · TTFT 0.1s · 352.2 tok/s · 15.4 tok/cycle
+[2026-12-23 23:34:41][DEBUG] 23:34:41 Started · request 151 · input 103,764 · cached 103,712 · reuse ended: prompt parts from the cache at 103,712 · effort absent · thinking off
+[2026-12-23 23:34:42][DEBUG] 23:34:42 Done · request 151 · input 103,764 · cached 103,712 · output 305 · tools 12·a67e0e67 · TTFT 0.1s · 349.8 tok/s · 15.2 tok/cycle
+[2026-12-23 23:34:42][DEBUG] 23:34:42 Started · request 152 · input 104,093 · cached 104,064 · reuse ended: prompt parts from the cache at 104,064 · effort absent · thinking off
+[2026-12-23 23:34:42][DEBUG] 23:34:42 Done · request 152 · input 104,093 · cached 104,064 · output 64 · tools 12·a67e0e67 · TTFT 0.1s · 358.2 tok/s · 15.8 tok/cycle
+[2026-12-23 23:34:42][DEBUG] 23:34:42 Started · request 153 · input 104,181 · cached 104,128 · reuse ended: prompt parts from the cache at 104,128 · effort absent · thinking off
+[2026-12-23 23:34:45][DEBUG] 23:34:45 Done · request 153 · input 104,181 · cached 104,128 · output 915 · tools 12·a67e0e67 · TTFT 0.1s · 357.1 tok/s · 15.2 tok/cycle
+[2026-12-23 23:34:45][DEBUG] 23:34:45 Started · request 154 · input 105,118 · cached 105,088 · reuse ended: prompt parts from the cache at 105,088 · effort absent · thinking off
+[2026-12-23 23:34:46][DEBUG] 23:34:46 Done · request 154 · input 105,118 · cached 105,088 · output 509 · tools 12·a67e0e67 · TTFT 0.1s · 364.7 tok/s · 15.9 tok/cycle
+[2026-12-23 23:34:46][DEBUG] 23:34:46 Started · request 155 · input 105,649 · cached 105,600 · reuse ended: prompt parts from the cache at 105,600 · effort absent · thinking off
+[2026-12-23 23:34:48][DEBUG] 23:34:48 Done · request 155 · input 105,649 · cached 105,600 · output 562 · tools 12·a67e0e67 · TTFT 0.1s · 357.4 tok/s · 15.6 tok/cycle
+[2026-12-23 23:34:48][DEBUG] 23:34:48 Started · request 156 · input 106,233 · cached 106,208 · reuse ended: prompt parts from the cache at 106,208 · effort absent · thinking off
+[2026-12-23 23:34:53][DEBUG] 23:34:53 Done · request 156 · input 106,233 · cached 106,208 · output 1,889 · tools 12·a67e0e67 · TTFT 0.1s · 363.1 tok/s · 15.7 tok/cycle
+[2026-12-23 23:34:53][DEBUG] 23:34:53 Started · request 157 · input 108,145 · cached 108,096 · reuse ended: prompt parts from the cache at 108,096 · effort absent · thinking off
+[2026-12-23 23:34:55][DEBUG] 23:34:55 Done · request 157 · input 108,145 · cached 108,096 · output 640 · tools 12·a67e0e67 · TTFT 0.1s · 362.3 tok/s · 16.0 tok/cycle
+[2026-12-23 23:34:55][DEBUG] 23:34:55 Started · request 158 · input 108,848 · cached 108,128 · reuse ended: prompt parts from the cache at 108,128 · effort absent · thinking off
+[2026-12-23 23:35:03][DEBUG] 23:35:03 Done · request 158 · input 108,848 · cached 108,128 · output 1,561 · tools 12·a67e0e67 · TTFT 0.8s · 239.4 tok/s · 8.3 tok/cycle
+[2026-12-23 23:35:03][DEBUG] 23:35:03 Started · request 159 · input 108,808 · cached 108,768 · reuse ended: prompt parts from the cache at 108,768 · effort absent · thinking off
+[2026-12-23 23:35:05][DEBUG] 23:35:05 Done · request 159 · input 108,808 · cached 108,768 · output 741 · tools 12·a67e0e67 · TTFT 0.1s · 355.4 tok/s · 15.7 tok/cycle
+[2026-12-23 23:35:05][DEBUG] 23:35:05 Started · request 160 · input 109,571 · cached 109,536 · reuse ended: prompt parts from the cache at 109,536 · effort absent · thinking off
+[2026-12-23 23:35:06][DEBUG] 23:35:06 Done · request 160 · input 109,571 · cached 109,536 · output 305 · tools 12·a67e0e67 · TTFT 0.1s · 353.0 tok/s · 15.2 tok/cycle
+[2026-12-23 23:35:06][DEBUG] 23:35:06 Started · request 161 · input 109,900 · cached 109,856 · reuse ended: prompt parts from the cache at 109,856 · effort absent · thinking off
+[2026-12-23 23:35:07][DEBUG] 23:35:07 Done · request 161 · input 109,900 · cached 109,856 · output 489 · tools 12·a67e0e67 · TTFT 0.1s · 366.4 tok/s · 15.7 tok/cycle
+[2026-12-23 23:35:08][DEBUG] 23:35:08 Started · request 162 · input 110,415 · cached 110,368 · reuse ended: prompt parts from the cache at 110,368 · effort absent · thinking off
+[2026-12-23 23:35:09][DEBUG] 23:35:09 Done · request 162 · input 110,415 · cached 110,368 · output 511 · tools 12·a67e0e67 · TTFT 0.1s · 369.2 tok/s · 15.9 tok/cycle
+[2026-12-23 23:35:09][DEBUG] 23:35:09 Started · request 163 · input 110,952 · cached 110,912 · reuse ended: prompt parts from the cache at 110,912 · effort absent · thinking off
+[2026-12-23 23:35:10][DEBUG] 23:35:10 Done · request 163 · input 110,952 · cached 110,912 · output 306 · tools 12·a67e0e67 · TTFT 0.1s · 355.2 tok/s · 15.2 tok/cycle
+[2026-12-23 23:35:10][DEBUG] 23:35:10 Started · request 164 · input 111,284 · cached 111,232 · reuse ended: prompt parts from the cache at 111,232 · effort absent · thinking off
+[2026-12-23 23:35:11][DEBUG] 23:35:11 Done · request 164 · input 111,284 · cached 111,232 · output 198 · tools 12·a67e0e67 · TTFT 0.1s · 355.8 tok/s · 15.2 tok/cycle
+[2026-12-23 23:35:11][DEBUG] 23:35:11 Started · request 165 · input 11,344 · cached 6,336 · reuse ended: KV matched 32 tokens past the last state · effort absent · thinking off
+[2026-12-23 23:35:17][DEBUG] 23:35:17 Done · request 165 · input 11,344 · cached 6,336 · deduplicated 32 · output 99 · tools 12·a67e0e67 · TTFT 5.0s · 107.4 tok/s · 3.0 tok/cycle
+[2026-12-23 23:35:18][DEBUG] 23:35:18 Started · request 166 · input 13,909 · cached 11,424 · reuse ended: prompt parts from the cache at 11,424 · effort absent · thinking off
+[2026-12-23 23:35:21][DEBUG] 23:35:21 Done · request 166 · input 13,909 · cached 11,424 · output 96 · tools 12·a67e0e67 · TTFT 2.6s · 178.1 tok/s · 5.9 tok/cycle

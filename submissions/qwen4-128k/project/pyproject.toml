@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bim-qa"
+version = "1.0.0"
+description = "BIM Quality Assurance and Quality Control Validation Engine"
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+authors = [
+    {name = "BIM QA Team", email = "bim-qa@example.com"}
+]
+keywords = ["bim", "validation", "quality", "engineering"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Topic :: Software Development :: Quality Assurance",
+    "Programming Language :: Python :: 3.11",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0.0",
+    "pytest-cov>=4.0.0",
+]
+
+[project.scripts]
+bim-qa = "bim_qa.cli:main"
+
+[tool.setuptools]
+packages = ["bim_qa"]
+
+[tool.pytest.ini_options]
+testpaths = ["bim_qa/tests"]
+pythonpath = ["."]
+addopts = "--strict-markers --tb=short"

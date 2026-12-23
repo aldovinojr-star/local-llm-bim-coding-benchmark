@@ -5,5 +5,7 @@
   "peak_reported_tok_per_sec": 363.7,
   "max_input": 49513,
   "max_input_plus_output": 50082,
+  "max_single_output": 16384,
+  "captured_interval_seconds": 695,
   "output_limit_hits": 2
 }
