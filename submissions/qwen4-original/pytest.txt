@@ -1,0 +1,46 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.11.18, pytest-9.2.0, pluggy-1.7.0 -- /Users/benchmark-user/AI-Benchmark/Qwen4_64K/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /Users/benchmark-user/AI-Benchmark/Qwen4_64K
+collecting ... collected 38 items
+
+bim_qa/tests/test_validation.py::TestModels::test_bim_element_creation PASSED [  2%]
+bim_qa/tests/test_validation.py::TestModels::test_violation_creation PASSED [  5%]
+bim_qa/tests/test_validation.py::TestModels::test_compliance_result PASSED [  7%]
+bim_qa/tests/test_validation.py::TestModels::test_validation_report_initialization PASSED [ 10%]
+bim_qa/tests/test_validation.py::TestConfig::test_load_config_from_file PASSED [ 13%]
+bim_qa/tests/test_validation.py::TestConfig::test_load_config_missing_file PASSED [ 15%]
+bim_qa/tests/test_validation.py::TestConfig::test_load_config_invalid_json PASSED [ 18%]
+bim_qa/tests/test_validation.py::TestConfig::test_load_config_missing_rules_key PASSED [ 21%]
+bim_qa/tests/test_validation.py::TestParser::test_parse_csv_valid PASSED [ 23%]
+bim_qa/tests/test_validation.py::TestParser::test_parse_csv_missing_file PASSED [ 26%]
+bim_qa/tests/test_validation.py::TestParser::test_parse_csv_invalid_format PASSED [ 28%]
+bim_qa/tests/test_validation.py::TestParser::test_parse_json_valid PASSED [ 31%]
+bim_qa/tests/test_validation.py::TestParser::test_parse_json_invalid_format PASSED [ 34%]
+bim_qa/tests/test_validation.py::TestParser::test_detect_file_type PASSED [ 36%]
+bim_qa/tests/test_validation.py::TestValidator::test_validation_engine_initialization PASSED [ 39%]
+bim_qa/tests/test_validation.py::TestValidator::test_validate_element_missing_required_fields PASSED [ 42%]
+bim_qa/tests/test_validation.py::TestValidator::test_validate_element_duplicate_element_id PASSED [ 44%]
+bim_qa/tests/test_validation.py::TestValidator::test_validate_element_duplicate_asset_id PASSED [ 47%]
+bim_qa/tests/test_validation.py::TestValidator::test_validate_element_invalid_level PASSED [ 50%]
+bim_qa/tests/test_validation.py::TestValidator::test_validate_element_invalid_fire_rating PASSED [ 52%]
+bim_qa/tests/test_validation.py::TestValidator::test_validate_elements_with_duplicate_ids PASSED [ 55%]
+bim_qa/tests/test_validation.py::TestValidator::test_validate_elements_with_duplicate_asset_ids PASSED [ 57%]
+bim_qa/tests/test_validation.py::TestValidator::test_validate_elements_with_invalid_levels PASSED [ 60%]
+bim_qa/tests/test_validation.py::TestValidator::test_validate_elements_with_invalid_fire_ratings PASSED [ 63%]
+bim_qa/tests/test_validation.py::TestValidator::test_validate_elements_with_whitespace_only PASSED [ 65%]
+bim_qa/tests/test_validation.py::TestValidator::test_validate_elements_with_inconsistent_types PASSED [ 68%]
+bim_qa/tests/test_validation.py::TestValidator::test_validate_elements_with_malformed_json PASSED [ 71%]
+bim_qa/tests/test_validation.py::TestValidator::test_validate_elements_with_empty_dataset PASSED [ 73%]
+bim_qa/tests/test_validation.py::TestValidator::test_validate_elements_with_large_dataset PASSED [ 76%]
+bim_qa/tests/test_validation.py::TestReporter::test_generate_csv_report PASSED [ 78%]
+bim_qa/tests/test_validation.py::TestReporter::test_generate_json_report PASSED [ 81%]
+bim_qa/tests/test_validation.py::TestReporter::test_generate_summary_report PASSED [ 84%]
+bim_qa/tests/test_validation.py::TestComplianceCalculation::test_compliance_rate_calculation PASSED [ 86%]
+bim_qa/tests/test_validation.py::TestComplianceCalculation::test_compliance_rate_with_no_violations PASSED [ 89%]
+bim_qa/tests/test_validation.py::TestComplianceCalculation::test_compliance_rate_with_all_violations PASSED [ 92%]
+bim_qa/tests/test_validation.py::TestComplianceCalculation::test_compliance_rate_with_empty_dataset PASSED [ 94%]
+bim_qa/tests/test_validation.py::TestIntegration::test_full_validation_pipeline PASSED [ 97%]
+bim_qa/tests/test_validation.py::TestIntegration::test_validation_with_default_config PASSED [100%]
+
+============================== 38 passed in 0.02s ==============================

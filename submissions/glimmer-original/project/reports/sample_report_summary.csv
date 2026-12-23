@@ -1,0 +1,11 @@
+scope,category,total_elements,compliant_elements,compliance_percentage,critical,warning,info
+overall,,15,7,46.67,3,5,2
+category,Columns,2,1,50.0,0,1,0
+category,Doors,2,1,50.0,0,1,0
+category,Ducts,1,0,0.0,0,1,0
+category,Equipment,1,0,0.0,1,0,0
+category,Floors,1,1,100.0,0,0,0
+category,Pipes,2,1,50.0,1,0,0
+category,Roof Access,1,0,0.0,0,1,0
+category,Walls,3,2,66.67,1,0,1
+category,Windows,2,1,50.0,0,1,1

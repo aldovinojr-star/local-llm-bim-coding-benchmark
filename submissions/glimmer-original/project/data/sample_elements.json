@@ -1,0 +1,62 @@
+[
+  {
+    "ElementID": "J-001",
+    "Category": "Walls",
+    "Family": "Concrete Wall",
+    "Type": "200mm Solid",
+    "Level": "L1",
+    "FireRating": "60 min",
+    "AssetID": "JA-001",
+    "Material": "Concrete"
+  },
+  {
+    "ElementID": 1002,
+    "Category": "Doors",
+    "Family": "Single Door",
+    "Type": "900x2100 Fire",
+    "Level": "L2",
+    "FireRating": "1 hr",
+    "AssetID": "JA-002",
+    "Material": "Steel"
+  },
+  {
+    "ElementID": "J-003",
+    "Category": "Windows",
+    "Family": "Window Unit",
+    "Type": "1200x1200",
+    "Level": "L2",
+    "FireRating": null,
+    "AssetID": "JA-003",
+    "Material": "   "
+  },
+  {
+    "ElementID": "J-004",
+    "Category": "Floors",
+    "Family": "Concrete Slab",
+    "Type": "200mm Slab",
+    "Level": "Basement",
+    "FireRating": "None",
+    "AssetID": "JA-004",
+    "Material": "Concrete"
+  },
+  {
+    "ElementID": "J-005",
+    "Category": "Pipes",
+    "Family": "Supply Pipe",
+    "Type": "50mm Copper",
+    "Level": "L99",
+    "FireRating": "120 min",
+    "AssetID": "JA-005",
+    "Material": "Copper"
+  },
+  {
+    "ElementID": "J-006",
+    "Category": "Equipment",
+    "Family": "AHU",
+    "Type": "AHU-01",
+    "Level": "Roof",
+    "FireRating": "None",
+    "AssetID": "JA-004",
+    "Material": "Steel"
+  }
+]

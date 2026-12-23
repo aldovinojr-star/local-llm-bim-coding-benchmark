@@ -1,0 +1,242 @@
+{
+  "global_rules": [
+    {
+      "id": "RIG-001",
+      "field": "ElementID",
+      "type": "required",
+      "severity": "Critical"
+    },
+    {
+      "id": "RIG-002",
+      "field": "Category",
+      "type": "required",
+      "severity": "Critical"
+    },
+    {
+      "id": "RIG-003",
+      "field": "Family",
+      "type": "required",
+      "severity": "Warning"
+    },
+    {
+      "id": "RIG-004",
+      "field": "Type",
+      "type": "required",
+      "severity": "Warning"
+    },
+    {
+      "id": "RIG-005",
+      "field": "Level",
+      "type": "required",
+      "severity": "Warning"
+    },
+    {
+      "id": "RIG-006",
+      "field": "FireRating",
+      "type": "required",
+      "severity": "Warning"
+    },
+    {
+      "id": "RIG-007",
+      "field": "AssetID",
+      "type": "required",
+      "severity": "Warning"
+    },
+    {
+      "id": "RIG-008",
+      "field": "Material",
+      "type": "required",
+      "severity": "Warning"
+    },
+    {
+      "id": "RIG-009",
+      "field": "ElementID",
+      "type": "unique",
+      "severity": "Critical"
+    },
+    {
+      "id": "RIG-010",
+      "field": "AssetID",
+      "type": "unique",
+      "severity": "Warning"
+    }
+  ],
+  "categories": {
+    "Wall": {
+      "rules": [
+        {
+          "id": "WAL-001",
+          "field": "Material",
+          "type": "valid_values",
+          "severity": "Warning",
+          "parameters": {
+            "allowed_values": ["Concrete", "Brick", "Steel", "Wood", "Glass", "Gypsum"]
+          }
+        },
+        {
+          "id": "WAL-002",
+          "field": "FireRating",
+          "type": "valid_values",
+          "severity": "Warning",
+          "parameters": {
+            "allowed_values": ["0", "30", "60", "90", "120", "150", "180", "240", "300"]
+          }
+        }
+      ]
+    },
+    "Door": {
+      "rules": [
+        {
+          "id": "DOR-001",
+          "field": "FireRating",
+          "type": "valid_values",
+          "severity": "Warning",
+          "parameters": {
+            "allowed_values": ["0", "30", "60", "90", "120", "150", "180", "240", "300"]
+          }
+        },
+        {
+          "id": "DOR-002",
+          "field": "Material",
+          "type": "valid_values",
+          "severity": "Warning",
+          "parameters": {
+            "allowed_values": ["Wood", "Steel", "Glass", "Aluminum", "PVC", "Fiberglass"]
+          }
+        }
+      ]
+    },
+    "Window": {
+      "rules": [
+        {
+          "id": "WIN-001",
+          "field": "Material",
+          "type": "valid_values",
+          "severity": "Warning",
+          "parameters": {
+            "allowed_values": ["Wood", "uPVC", "Aluminum", "Glass"]
+          }
+        },
+        {
+          "id": "WIN-002",
+          "field": "FireRating",
+          "type": "valid_values",
+          "severity": "Warning",
+          "parameters": {
+            "allowed_values": ["0", "30", "60", "90", "120"]
+          }
+        }
+      ]
+    },
+    "Slab": {
+      "rules": [
+        {
+          "id": "SLA-001",
+          "field": "Material",
+          "type": "valid_values",
+          "severity": "Warning",
+          "parameters": {
+            "allowed_values": ["Concrete", "Steel", "Wood"]
+          }
+        },
+        {
+          "id": "SLA-002",
+          "field": "FireRating",
+          "type": "valid_values",
+          "severity": "Warning",
+          "parameters": {
+            "allowed_values": ["0", "30", "60", "90", "120", "150", "180", "240", "300"]
+          }
+        }
+      ]
+    },
+    "Beam": {
+      "rules": [
+        {
+          "id": "BEA-001",
+          "field": "Material",
+          "type": "valid_values",
+          "severity": "Warning",
+          "parameters": {
+            "allowed_values": ["Concrete", "Steel", "Wood"]
+          }
+        },
+        {
+          "id": "BEA-002",
+          "field": "FireRating",
+          "type": "valid_values",
+          "severity": "Warning",
+          "parameters": {
+            "allowed_values": ["0", "30", "60", "90", "120", "150", "180", "240", "300"]
+          }
+        }
+      ]
+    },
+    "Column": {
+      "rules": [
+        {
+          "id": "COL-001",
+          "field": "Material",
+          "type": "valid_values",
+          "severity": "Warning",
+          "parameters": {
+            "allowed_values": ["Concrete", "Steel", "Wood"]
+          }
+        },
+        {
+          "id": "COL-002",
+          "field": "FireRating",
+          "type": "valid_values",
+          "severity": "Warning",
+          "parameters": {
+            "allowed_values": ["0", "30", "60", "90", "120", "150", "180", "240", "300"]
+          }
+        }
+      ]
+    },
+    "Roof": {
+      "rules": [
+        {
+          "id": "ROF-001",
+          "field": "Material",
+          "type": "valid_values",
+          "severity": "Warning",
+          "parameters": {
+            "allowed_values": ["Concrete", "Steel", "Wood", "Asphalt", "Metal"]
+          }
+        },
+        {
+          "id": "ROF-002",
+          "field": "FireRating",
+          "type": "valid_values",
+          "severity": "Warning",
+          "parameters": {
+            "allowed_values": ["0", "30", "60", "90", "120", "150", "180", "240", "300"]
+          }
+        }
+      ]
+    },
+    "Floor": {
+      "rules": [
+        {
+          "id": "FLO-001",
+          "field": "Material",
+          "type": "valid_values",
+          "severity": "Warning",
+          "parameters": {
+            "allowed_values": ["Concrete", "Steel", "Wood", "Tile"]
+          }
+        },
+        {
+          "id": "FLO-002",
+          "field": "FireRating",
+          "type": "valid_values",
+          "severity": "Warning",
+          "parameters": {
+            "allowed_values": ["0", "30", "60", "90", "120", "150", "180", "240", "300"]
+          }
+        }
+      ]
+    }
+  }
+}

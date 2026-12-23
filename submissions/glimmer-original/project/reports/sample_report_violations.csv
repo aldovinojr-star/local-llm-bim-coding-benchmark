@@ -1,0 +1,11 @@
+element_id,category,field,rule,severity,message,value,source_index
+E-002,Walls,FireRating,fire_rating_format,Info,FireRating '60 minutes' should be written as '60 min',60 minutes,1
+E-004,Windows,Level,level_format,Info,Level 'l2' should be written as 'L2',l2,3
+E-007,Walls,FireRating,invalid_fire_rating,Critical,FireRating '45 min' is not a valid fire rating,45 min,6
+E-008,Doors,Level,invalid_level,Warning,Level 'L9' is not a valid level,L9,7
+E-009,Pipes,ElementID,duplicate_element_id,Critical,ElementID 'E-009' appears more than once,E-009,9
+E-010,Ducts,AssetID,duplicate_asset_id,Warning,AssetID 'A-009' appears more than once,A-009,10
+E-011,Windows,Material,missing_required,Warning,Required field 'Material' is missing or empty,,11
+E-012,Roof Access,Category,unknown_category,Warning,Category 'Roof Access' is not defined in the configuration,Roof Access,12
+E-013,Columns,Material,material_not_allowed,Warning,Material 'Plastic' is not allowed for category 'Columns',Plastic,13
+,Equipment,ElementID,missing_required,Critical,Required field 'ElementID' is missing or empty,,14

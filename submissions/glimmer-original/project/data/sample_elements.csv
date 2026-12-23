@@ -1,0 +1,16 @@
+ElementID,Category,Family,Type,Level,FireRating,AssetID,Material
+E-001,Walls,Concrete Wall,200mm Solid,L1,60 min,A-001,Concrete
+E-002,Walls,Gypsum Partition,100mm Stud,L1,60 minutes,A-002,Gypsum
+E-003,Doors,Single Door,900x2100 Fire,L2,30 min,A-003,Steel
+E-004,Windows,Window Unit,1200x1200,l2,None,A-004,Aluminium
+E-005,Floors,Concrete Slab,200mm Slab,L1,None,A-005,Concrete
+E-006,Columns,Column,300x300 RC,L1,180 min,A-006,Concrete
+E-007,Walls,Concrete Wall,200mm Solid,L1,45 min,A-007,Concrete
+E-008,Doors,Single Door,900x2100,L9,60 min,A-008,Steel
+E-009,Pipes,Supply Pipe,50mm Copper,L2,None,A-009,Copper
+E-009,Pipes,Supply Pipe,50mm Copper,L2,None,A-010,Copper
+E-010,Ducts,Supply Duct,600x300,L3,None,A-009,Galvanised Steel
+E-011,Windows,Window Unit,900x900,L3,None,A-011,
+E-012,Roof Access,Steel Hatch,600x600,L5,None,A-012,Steel
+E-013,Columns,Column,300x300 RC,L1,120 min,A-013,Plastic
+,Equipment,AHU,AHU-01,Roof,None,A-014,Steel

@@ -1,0 +1,239 @@
+{
+  "source_file": "data/sample_elements.json",
+  "config_file": "config/rules.json",
+  "summary": {
+    "total_elements": 6,
+    "compliant_elements": 3,
+    "compliance_percentage": 50.0,
+    "critical": 1,
+    "warning": 4,
+    "info": 1,
+    "total_violations": 6
+  },
+  "category_statistics": [
+    {
+      "category": "Doors",
+      "total_elements": 1,
+      "compliant_elements": 1,
+      "compliance_percentage": 100.0,
+      "critical": 0,
+      "warning": 0,
+      "info": 1
+    },
+    {
+      "category": "Equipment",
+      "total_elements": 1,
+      "compliant_elements": 0,
+      "compliance_percentage": 0.0,
+      "critical": 0,
+      "warning": 1,
+      "info": 0
+    },
+    {
+      "category": "Floors",
+      "total_elements": 1,
+      "compliant_elements": 1,
+      "compliance_percentage": 100.0,
+      "critical": 0,
+      "warning": 0,
+      "info": 0
+    },
+    {
+      "category": "Pipes",
+      "total_elements": 1,
+      "compliant_elements": 0,
+      "compliance_percentage": 0.0,
+      "critical": 1,
+      "warning": 1,
+      "info": 0
+    },
+    {
+      "category": "Walls",
+      "total_elements": 1,
+      "compliant_elements": 1,
+      "compliance_percentage": 100.0,
+      "critical": 0,
+      "warning": 0,
+      "info": 0
+    },
+    {
+      "category": "Windows",
+      "total_elements": 1,
+      "compliant_elements": 0,
+      "compliance_percentage": 0.0,
+      "critical": 0,
+      "warning": 2,
+      "info": 0
+    }
+  ],
+  "violations": [
+    {
+      "element_id": "1002",
+      "category": "Doors",
+      "field": "FireRating",
+      "rule": "fire_rating_format",
+      "severity": "Info",
+      "message": "FireRating '1 hr' should be written as '60 min'",
+      "value": "1 hr",
+      "source_index": 1
+    },
+    {
+      "element_id": "J-003",
+      "category": "Windows",
+      "field": "FireRating",
+      "rule": "missing_required",
+      "severity": "Warning",
+      "message": "Required field 'FireRating' is missing or empty",
+      "value": null,
+      "source_index": 2
+    },
+    {
+      "element_id": "J-003",
+      "category": "Windows",
+      "field": "Material",
+      "rule": "missing_required",
+      "severity": "Warning",
+      "message": "Required field 'Material' is missing or empty",
+      "value": null,
+      "source_index": 2
+    },
+    {
+      "element_id": "J-005",
+      "category": "Pipes",
+      "field": "Level",
+      "rule": "invalid_level",
+      "severity": "Warning",
+      "message": "Level 'L99' is not a valid level",
+      "value": "L99",
+      "source_index": 4
+    },
+    {
+      "element_id": "J-005",
+      "category": "Pipes",
+      "field": "FireRating",
+      "rule": "invalid_fire_rating",
+      "severity": "Critical",
+      "message": "FireRating '120 min' is not a valid fire rating",
+      "value": "120 min",
+      "source_index": 4
+    },
+    {
+      "element_id": "J-006",
+      "category": "Equipment",
+      "field": "AssetID",
+      "rule": "duplicate_asset_id",
+      "severity": "Warning",
+      "message": "AssetID 'JA-004' appears more than once",
+      "value": "JA-004",
+      "source_index": 5
+    }
+  ],
+  "elements": [
+    {
+      "element_id": "J-001",
+      "category": "Walls",
+      "source_index": 0,
+      "compliant": true,
+      "violations": []
+    },
+    {
+      "element_id": "1002",
+      "category": "Doors",
+      "source_index": 1,
+      "compliant": true,
+      "violations": [
+        {
+          "element_id": "1002",
+          "category": "Doors",
+          "field": "FireRating",
+          "rule": "fire_rating_format",
+          "severity": "Info",
+          "message": "FireRating '1 hr' should be written as '60 min'",
+          "value": "1 hr",
+          "source_index": 1
+        }
+      ]
+    },
+    {
+      "element_id": "J-003",
+      "category": "Windows",
+      "source_index": 2,
+      "compliant": false,
+      "violations": [
+        {
+          "element_id": "J-003",
+          "category": "Windows",
+          "field": "FireRating",
+          "rule": "missing_required",
+          "severity": "Warning",
+          "message": "Required field 'FireRating' is missing or empty",
+          "value": null,
+          "source_index": 2
+        },
+        {
+          "element_id": "J-003",
+          "category": "Windows",
+          "field": "Material",
+          "rule": "missing_required",
+          "severity": "Warning",
+          "message": "Required field 'Material' is missing or empty",
+          "value": null,
+          "source_index": 2
+        }
+      ]
+    },
+    {
+      "element_id": "J-004",
+      "category": "Floors",
+      "source_index": 3,
+      "compliant": true,
+      "violations": []
+    },
+    {
+      "element_id": "J-005",
+      "category": "Pipes",
+      "source_index": 4,
+      "compliant": false,
+      "violations": [
+        {
+          "element_id": "J-005",
+          "category": "Pipes",
+          "field": "Level",
+          "rule": "invalid_level",
+          "severity": "Warning",
+          "message": "Level 'L99' is not a valid level",
+          "value": "L99",
+          "source_index": 4
+        },
+        {
+          "element_id": "J-005",
+          "category": "Pipes",
+          "field": "FireRating",
+          "rule": "invalid_fire_rating",
+          "severity": "Critical",
+          "message": "FireRating '120 min' is not a valid fire rating",
+          "value": "120 min",
+          "source_index": 4
+        }
+      ]
+    },
+    {
+      "element_id": "J-006",
+      "category": "Equipment",
+      "source_index": 5,
+      "compliant": false,
+      "violations": [
+        {
+          "element_id": "J-006",
+          "category": "Equipment",
+          "field": "AssetID",
+          "rule": "duplicate_asset_id",
+          "severity": "Warning",
+          "message": "AssetID 'JA-004' appears more than once",
+          "value": "JA-004",
+          "source_index": 5
+        }
+      ]
+    }
+  ]
+}

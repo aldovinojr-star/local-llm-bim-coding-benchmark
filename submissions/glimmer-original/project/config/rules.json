@@ -1,0 +1,74 @@
+{
+  "required_fields": ["ElementID", "Category", "Family", "Type", "Level", "FireRating", "AssetID", "Material"],
+  "valid_levels": ["Ground", "L0", "L1", "L2", "L3", "L4", "L5", "Roof", "Basement", "Mezzanine"],
+  "valid_fire_ratings": ["None", "30 min", "60 min", "90 min", "120 min", "180 min", "240 min"],
+  "missing_severity_by_field": {
+    "ElementID": "Critical",
+    "Category": "Critical",
+    "AssetID": "Critical",
+    "Family": "Warning",
+    "Type": "Warning",
+    "Level": "Warning",
+    "FireRating": "Warning",
+    "Material": "Warning"
+  },
+  "severities": {
+    "duplicate_element_id": "Critical",
+    "duplicate_asset_id": "Warning",
+    "invalid_fire_rating": "Critical",
+    "invalid_level": "Warning",
+    "unknown_category": "Warning",
+    "invalid_type": "Warning",
+    "material_not_allowed": "Warning"
+  },
+  "category_rules": {
+    "Walls": {
+      "required_fields": ["ElementID", "Category", "Family", "Type", "Level", "FireRating", "AssetID", "Material"],
+      "valid_materials": ["Concrete", "Masonry", "Gypsum", "Steel Stud", "Timber"],
+      "allowed_fire_ratings": ["30 min", "60 min", "90 min", "120 min"],
+      "fire_rating_required": true
+    },
+    "Doors": {
+      "required_fields": ["ElementID", "Category", "Family", "Type", "Level", "FireRating", "AssetID", "Material"],
+      "valid_materials": ["Steel", "Timber", "Aluminium", "Glass"],
+      "allowed_fire_ratings": ["30 min", "60 min", "90 min"],
+      "fire_rating_required": true
+    },
+    "Windows": {
+      "required_fields": ["ElementID", "Category", "Family", "Type", "Level", "FireRating", "AssetID", "Material"],
+      "valid_materials": ["Aluminium", "uPVC", "Timber", "Glass"],
+      "allowed_fire_ratings": ["None", "30 min", "60 min"],
+      "fire_rating_required": false
+    },
+    "Floors": {
+      "required_fields": ["ElementID", "Category", "Family", "Type", "Level", "FireRating", "AssetID", "Material"],
+      "valid_materials": ["Concrete", "Timber", "Steel"],
+      "allowed_fire_ratings": ["None", "60 min", "90 min", "120 min"],
+      "fire_rating_required": false
+    },
+    "Columns": {
+      "required_fields": ["ElementID", "Category", "Family", "Type", "Level", "FireRating", "AssetID", "Material"],
+      "valid_materials": ["Concrete", "Steel", "Timber"],
+      "allowed_fire_ratings": ["60 min", "90 min", "120 min", "180 min"],
+      "fire_rating_required": true
+    },
+    "Ducts": {
+      "required_fields": ["ElementID", "Category", "Family", "Type", "Level", "FireRating", "AssetID", "Material"],
+      "valid_materials": ["Galvanised Steel", "Stainless Steel", "Flexible"],
+      "allowed_fire_ratings": ["None", "60 min"],
+      "fire_rating_required": false
+    },
+    "Pipes": {
+      "required_fields": ["ElementID", "Category", "Family", "Type", "Level", "FireRating", "AssetID", "Material"],
+      "valid_materials": ["Copper", "PVC", "Steel"],
+      "allowed_fire_ratings": ["None"],
+      "fire_rating_required": false
+    },
+    "Equipment": {
+      "required_fields": ["ElementID", "Category", "Family", "Type", "Level", "FireRating", "AssetID", "Material"],
+      "valid_materials": ["Steel", "Stainless Steel"],
+      "allowed_fire_ratings": ["None", "60 min"],
+      "fire_rating_required": false
+    }
+  }
+}
