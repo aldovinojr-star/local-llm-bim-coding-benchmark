@@ -2,7 +2,7 @@
 
 **A practical, open comparison of autonomous coding agents on a real AEC software task.**
 
-![Qwen4 versus Muse Glimmer results](assets/benchmark.png)
+![Qwen4 versus Muse Glimmer results](assets/benchmark-v2.png)
 
 Standard coding benchmarks often measure isolated functions. This benchmark asks a local coding agent to produce an entire Building Information Modeling (BIM) QA/QC validation application: data ingestion, external rules, validation, error handling, compliance reporting, a CLI, unit tests, documentation, and reusable architecture.
 
