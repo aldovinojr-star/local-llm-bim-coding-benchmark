@@ -1,0 +1,14 @@
+ElementID,Category,Family,Type,Level,FireRating,AssetID,Material
+E-001,Doors,Wooden Single Doors,Fire Door 60, L01 ,60 min,A-001,Pine
+E-002,Doors,Wooden Single Doors,Standard Door,L01,30 min,A-002,Pine
+E-003,Walls,Basic Wall,Interior Partition,L02,90 min,A-003,Drywall
+E-004,Floors,Concrete Floor,Slab on Grade,L01,,A-004,Concrete
+E-005,Columns,Structural Column,Rectangular Column,L02,,A-005,Steel
+E-006,Beams,Structural Beam,I-Beam,L03,,A-006,Steel
+E-007,Windows,Curtain Wall,Fixed Window,L02,,A-007,Glass
+E-008,Doors,Wooden Single Doors,Fire Door 90,L99,fireproof,A-008,Pine
+E-001,Doors,Wooden Single Doors,Duplicate Door,L01,60 min,A-009,Pine
+E-009,Doors,Wooden Single Doors,Duplicate Asset Door,L01,60 min,A-001,Pine
+E-010,Walls,Basic Wall,Exterior Wall,,60 min,A-010,
+E-011,Windows,Curtain Wall,,L02,,,
+E-012,Plumbing Fixtures,Sanitary Fixture,Toilet,L02,,A-012,Porcelain

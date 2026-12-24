@@ -1,0 +1,83 @@
+[
+  {
+    "ElementID": "DOOR-00101",
+    "Category": "Door",
+    "Family": "Single-Leaf",
+    "Type": "D-11",
+    "Level": "L01",
+    "FireRating": "90MIN",
+    "AssetID": "AST-000101",
+    "Material": "Steel"
+  },
+  {
+    "ElementID": "DOOR-00102",
+    "Category": "Door",
+    "Family": "Single-Leaf",
+    "Type": "D-12",
+    "Level": null,
+    "FireRating": 2,
+    "AssetID": "AST-000102",
+    "Material": "Steel"
+  },
+  {
+    "ElementID": "WALL-00103",
+    "Category": "Wall",
+    "Family": "Core Wall",
+    "Type": "CW-300",
+    "Level": "L02",
+    "FireRating": "2HR",
+    "AssetID": "AST-000103",
+    "Material": "Concrete"
+  },
+  {
+    "ElementID": "EQUIP-00104",
+    "Category": "Equipment",
+    "Family": "AHU",
+    "Type": "AHU-2",
+    "Level": "L00",
+    "FireRating": "1HR",
+    "AssetID": "AST-000104",
+    "Material": "Metal",
+    "PowerRating": 15.5
+  },
+  {
+    "ElementID": "BEAM-00105",
+    "Category": "Beam",
+    "Family": "Steel Beam",
+    "Type": "B-02",
+    "Level": "L01",
+    "FireRating": "2HR",
+    "AssetID": "AST-000105",
+    "Material": "Steel"
+  },
+  {
+    "ElementID": "DOOR-00101",
+    "Category": "Door",
+    "Family": "Double-Leaf",
+    "Type": "D-13",
+    "Level": "L02",
+    "FireRating": "90MIN",
+    "AssetID": "AST-000106",
+    "Material": "Steel"
+  },
+  {
+    "ElementID": "WIN-00106",
+    "Category": "Window",
+    "Family": "Fixed",
+    "Type": "W-2",
+    "Level": "L03",
+    "FireRating": "1HR",
+    "AssetID": "AST-999",
+    "Material": "Wood"
+  },
+  {
+    "ElementID": "SLAB-00107",
+    "Category": "Slab",
+    "Family": "Floor Slab",
+    "Type": "FS-2",
+    "Level": "L01",
+    "FireRating": "4HR",
+    "AssetID": "AST-000107",
+    "Material": "   "
+  }
+]
