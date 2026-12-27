@@ -1,0 +1,11 @@
+RuleID,Severity,ElementID,Category,Message
+LEVEL-INVALID,Critical,W-003,Wall,"Level 'Level 5' is not valid (allowed: Level 0, Level 1, Level 2, Level 3, Roof)"
+DUP-ELEMENT,Critical,W-001,Wall,Duplicate ElementID 'W-001' (first seen in element 1)
+REQ-MISSING,Critical,D-002,Door,Missing required value for 'FireRating'
+REQ-MISSING,Critical,S-001,Slab,Missing required value for 'FireRating'
+REQ-MISSING,Critical,C-001,Column,Missing required value for 'FireRating'
+REQ-MISSING,Critical,F-001,Furniture,Missing required value for 'FireRating'
+INFO,Info,W-004,Wall,AssetID looks like a placeholder; assign a real asset tag
+REQ-MISSING,Critical,W-005,unknown,Missing required value for 'Category'
+REQ-MISSING,Critical,W-006,Wall,Missing required value for 'Level'
+DUP-ASSET,Warning,W-006,Wall,Duplicate AssetID 'AST-1001' (first seen in element 1)

@@ -1,0 +1,54 @@
+{
+  "elements": [
+    {
+      "ElementID": "W-101",
+      "Category": "Wall",
+      "Family": "Basic Wall",
+      "Type": "Generic 200",
+      "Level": "Level 1",
+      "FireRating": "2h",
+      "AssetID": 100001,
+      "Material": "Concrete"
+    },
+    {
+      "ElementID": "W-102",
+      "Category": "Wall",
+      "Family": "Basic Wall",
+      "Type": "Generic 300",
+      "Level": "Level 2",
+      "FireRating": "2h",
+      "AssetID": "100002",
+      "Material": "Brick"
+    },
+    {
+      "ElementID": "D-101",
+      "Category": "Door",
+      "Family": "Single-Flush",
+      "Type": "Wood 900x2100",
+      "Level": "Level 1",
+      "FireRating": "1h",
+      "AssetID": "200001",
+      "Material": "Steel"
+    },
+    {
+      "ElementID": 200002,
+      "Category": "Door",
+      "Family": "Single-Flush",
+      "Type": "Wood 900x2100",
+      "Level": "Basement",
+      "FireRating": "8h",
+      "AssetID": null,
+      "Material": ["Wood", "Steel"]
+    },
+    {
+      "ElementID": "S-101",
+      "Category": "Slab",
+      "Family": "Floor Slab",
+      "Type": "250mm",
+      "Level": "Level 0",
+      "FireRating": null,
+      "AssetID": "300001",
+      "Material": "Concrete"
+    }
+  ]
+}
