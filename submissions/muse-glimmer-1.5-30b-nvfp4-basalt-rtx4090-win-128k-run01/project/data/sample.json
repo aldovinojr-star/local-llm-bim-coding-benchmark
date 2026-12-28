@@ -1,0 +1,10 @@
+[
+  {"ElementID": "EL-101", "Category": "Walls", "Family": "Brick Wall", "Type": "200mm", "Level": "L1", "FireRating": "90", "AssetID": "AST-101", "Material": "Concrete"},
+  {"ElementID": "EL-102", "Category": "Doors", "Family": "Fire Door", "Type": "FD60", "Level": "L1", "FireRating": 60, "AssetID": "AST-102", "Material": "Oak"},
+  {"ElementID": "EL-103", "Category": "Columns", "Family": "Steel Column", "Type": "UC 305", "Level": "L2", "FireRating": "120", "AssetID": "AST-103", "Material": null},
+  {"ElementID": "EL-104", "Category": "Windows", "Family": "Aluminium Window", "Type": "DWF 1200", "Level": "Penthouse", "FireRating": "30", "AssetID": "AST-104", "Material": "Aluminium"},
+  {"ElementID": "EL-105", "Category": "Floors", "Family": "Concrete Slab", "Type": "200mm", "Level": "L1", "FireRating": "999", "AssetID": "AST-105", "Material": "Concrete"},
+  {"ElementID": "EL-106", "Category": "Pipes", "Family": "Copper Pipe", "Type": "DN50", "Level": "   ", "FireRating": "60", "AssetID": "AST-106", "Material": "Copper"},
+  {"ElementID": "EL-107", "Category": "Ducts", "Family": "Generic", "Type": "600x300", "Level": "L3", "FireRating": "60", "AssetID": "AST-107", "Material": "Generic"},
+  {"ElementID": "EL-108", "Category": "Windows", "Family": "Aluminium Window", "Type": "DWF 1200", "Level": "L1", "FireRating": "30", "AssetID": "AST-108", "Material": "Aluminium"}
+]

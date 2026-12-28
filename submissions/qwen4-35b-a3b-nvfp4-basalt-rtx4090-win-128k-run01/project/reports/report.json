@@ -1,0 +1,145 @@
+{
+  "input_files": [
+    "data\\sample_elements.csv"
+  ],
+  "summary": {
+    "total_elements": 13,
+    "compliant_elements": 5,
+    "non_compliant_elements": 8,
+    "compliance_percent": 38.46,
+    "violations_by_severity": {
+      "Critical": 8,
+      "Warning": 1,
+      "Info": 1
+    }
+  },
+  "category_statistics": {
+    "Column": {
+      "total_elements": 1,
+      "compliant_elements": 0,
+      "non_compliant_elements": 1,
+      "compliance_percent": 0.0,
+      "critical": 1,
+      "warning": 0,
+      "info": 0
+    },
+    "Door": {
+      "total_elements": 3,
+      "compliant_elements": 2,
+      "non_compliant_elements": 1,
+      "compliance_percent": 66.67,
+      "critical": 1,
+      "warning": 0,
+      "info": 0
+    },
+    "Furniture": {
+      "total_elements": 1,
+      "compliant_elements": 0,
+      "non_compliant_elements": 1,
+      "compliance_percent": 0.0,
+      "critical": 1,
+      "warning": 0,
+      "info": 0
+    },
+    "Slab": {
+      "total_elements": 1,
+      "compliant_elements": 0,
+      "non_compliant_elements": 1,
+      "compliance_percent": 0.0,
+      "critical": 1,
+      "warning": 0,
+      "info": 0
+    },
+    "Wall": {
+      "total_elements": 6,
+      "compliant_elements": 3,
+      "non_compliant_elements": 3,
+      "compliance_percent": 50.0,
+      "critical": 3,
+      "warning": 1,
+      "info": 1
+    },
+    "unknown": {
+      "total_elements": 1,
+      "compliant_elements": 0,
+      "non_compliant_elements": 1,
+      "compliance_percent": 0.0,
+      "critical": 1,
+      "warning": 0,
+      "info": 0
+    }
+  },
+  "violations": [
+    {
+      "rule_id": "LEVEL-INVALID",
+      "severity": "Critical",
+      "element_id": "W-003",
+      "category": "Wall",
+      "message": "Level 'Level 5' is not valid (allowed: Level 0, Level 1, Level 2, Level 3, Roof)"
+    },
+    {
+      "rule_id": "DUP-ELEMENT",
+      "severity": "Critical",
+      "element_id": "W-001",
+      "category": "Wall",
+      "message": "Duplicate ElementID 'W-001' (first seen in element 1)"
+    },
+    {
+      "rule_id": "REQ-MISSING",
+      "severity": "Critical",
+      "element_id": "D-002",
+      "category": "Door",
+      "message": "Missing required value for 'FireRating'"
+    },
+    {
+      "rule_id": "REQ-MISSING",
+      "severity": "Critical",
+      "element_id": "S-001",
+      "category": "Slab",
+      "message": "Missing required value for 'FireRating'"
+    },
+    {
+      "rule_id": "REQ-MISSING",
+      "severity": "Critical",
+      "element_id": "C-001",
+      "category": "Column",
+      "message": "Missing required value for 'FireRating'"
+    },
+    {
+      "rule_id": "REQ-MISSING",
+      "severity": "Critical",
+      "element_id": "F-001",
+      "category": "Furniture",
+      "message": "Missing required value for 'FireRating'"
+    },
+    {
+      "rule_id": "INFO",
+      "severity": "Info",
+      "element_id": "W-004",
+      "category": "Wall",
+      "message": "AssetID looks like a placeholder; assign a real asset tag"
+    },
+    {
+      "rule_id": "REQ-MISSING",
+      "severity": "Critical",
+      "element_id": "W-005",
+      "category": "unknown",
+      "message": "Missing required value for 'Category'"
+    },
+    {
+      "rule_id": "REQ-MISSING",
+      "severity": "Critical",
+      "element_id": "W-006",
+      "category": "Wall",
+      "message": "Missing required value for 'Level'"
+    },
+    {
+      "rule_id": "DUP-ASSET",
+      "severity": "Warning",
+      "element_id": "W-006",
+      "category": "Wall",
+      "message": "Duplicate AssetID 'AST-1001' (first seen in element 1)"
+    }
+  ],
+  "generated_at": "2026-12-27T15:52:14.874054+00:00"
+}

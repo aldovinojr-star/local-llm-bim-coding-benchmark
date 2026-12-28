@@ -1,0 +1,14 @@
+ElementID,Category,Family,Type,Level,FireRating,AssetID,Material
+W-001,Wall,Basic Wall,Generic 200,Level 1,2h,AST-1001,Concrete
+W-002,Wall,Basic Wall,Generic 300,Level 2,1h,AST-1002,Brick
+W-003,Wall,Basic Wall,Generic 200,Level 5,2h,AST-1003,Concrete
+W-001,Wall,Basic Wall,Generic 200,Level 1,2h,AST-1004,Concrete
+D-001,Door,Single-Flush,Wood 900x2100,Level 1,2h,AST-2001,Wood
+D-002,Door,Single-Flush,Wood 900x2100,Level 2,,AST-2002,Wood
+D-003,Door,Single-Flush,Glass 1200x2100,Level 1,4h,AST-2003,Glass
+S-001,Slab,Floor Slab,300mm,Level 0,,AST-3001,Concrete
+C-001,Column,Structural Column,W310x21,Level 1,,AST-3002,Steel
+F-001,Furniture,Desk,Standard Desk,Level 2,,AST-3003,Wood
+W-004,Wall,Basic Wall,Generic 150,Level 1,2h,TBD,Gypsum Board
+W-005,,Basic Wall,Generic 150,Level 1,1h,AST-3004,Brick
+W-006,Wall,Basic Wall,Generic 150,   ,1h,AST-1001,Concrete

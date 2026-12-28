@@ -1,0 +1,17 @@
+ElementID,Category,Family,Type,Level,FireRating,AssetID,Material
+EL-001,Walls,Brick Wall,200mm,L1,90,AST-001,Concrete
+EL-002,Doors,Fire Door,FD60,L1,60,AST-002,Oak
+EL-003,Columns,Steel Column,UC 305,L2,120,AST-003,Steel
+EL-004,Floors,Concrete Slab,200mm,L1,90,AST-004,Concrete
+EL-005,Windows,Aluminium Window,DWF 1200,L1,30,AST-005,Aluminium
+EL-006,Walls,Block Wall,100mm,L9,90,AST-006,Blockwork
+EL-007,Doors,Fire Door,FD60,L1,240,AST-007,Oak
+EL-008,Pipes,Copper Pipe,DN50,L2,60,AST-008,Copper
+EL-009,Ducts,Galvanised Duct,600x300,L3,60,AST-009,Galvanised Steel
+EL-001,Walls,Brick Wall,200mm,L1,90,AST-010,Concrete
+EL-011,Windows,Aluminium Window,DWF 1200,L2,30,AST-008,Aluminium
+EL-012,Ceilings,Acoustic Tile,600x600,L1,30,AST-012,Generic
+EL-013,Walls,Brick Wall,200mm,,90,AST-013,Concrete
+EL-014,Doors,Fire Door,FD60,L1,60,AST-014,
+,Columns,Steel Column,UC 305,L2,120,AST-015,Steel
+EL-016,Pipes,Copper Pipe,DN50,  L1  ,60,AST-016,Copper

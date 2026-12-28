@@ -1,0 +1,47 @@
+{
+  "version": "1.0",
+  "required_fields": [
+    "ElementID",
+    "Category",
+    "Family",
+    "Type",
+    "Level",
+    "FireRating",
+    "AssetID",
+    "Material"
+  ],
+  "valid_fire_ratings": ["0", "30", "60", "90", "120", "180", "240"],
+  "valid_levels": ["Basement", "L0", "L1", "L2", "L3", "L4", "L5", "Roof"],
+  "categories": {
+    "Walls": {
+      "allowed_fire_ratings": ["0", "60", "90", "120", "180"],
+      "allowed_levels": ["Basement", "L0", "L1", "L2", "L3", "L4", "L5", "Roof"]
+    },
+    "Doors": {
+      "allowed_fire_ratings": ["30", "60", "90", "120"],
+      "allowed_levels": ["Basement", "L0", "L1", "L2", "L3", "L4", "L5"]
+    },
+    "Columns": {
+      "allowed_fire_ratings": ["60", "90", "120", "180", "240"],
+      "allowed_levels": ["Basement", "L0", "L1", "L2", "L3", "L4", "L5", "Roof"]
+    },
+    "Floors": {
+      "allowed_fire_ratings": ["60", "90", "120"],
+      "allowed_levels": ["Basement", "L0", "L1", "L2", "L3", "L4", "L5"]
+    },
+    "Windows": {
+      "allowed_fire_ratings": ["0", "30", "60"],
+      "allowed_levels": ["L0", "L1", "L2", "L3", "L4", "L5"]
+    },
+    "Pipes": {
+      "allowed_fire_ratings": ["0", "30", "60", "90"],
+      "allowed_levels": ["Basement", "L0", "L1", "L2", "L3", "L4", "L5", "Roof"]
+    },
+    "Ducts": {
+      "allowed_fire_ratings": ["0", "30", "60", "90"],
+      "allowed_levels": ["Basement", "L0", "L1", "L2", "L3", "L4", "L5", "Roof"]
+    }
+  },
+  "generic_material_values": ["Generic", "Unknown", "TBD", "N/A"],
+  "generic_family_values": ["Generic", "Unknown", "TBD"]
+}
