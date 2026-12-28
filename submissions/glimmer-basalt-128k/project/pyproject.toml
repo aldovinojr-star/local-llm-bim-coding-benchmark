@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bim-qa"
+version = "1.0.0"
+description = "BIM QA/QC validation engine for CSV and JSON element data"
+requires-python = ">=3.11"
+authors = [{ name = "BIM QA/QC" }]
+license = { text = "MIT" }
+
+[tool.setuptools.packages.find]
+include = ["bim_qa*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

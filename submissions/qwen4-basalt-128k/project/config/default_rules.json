@@ -1,0 +1,48 @@
+{
+  "version": "1.0",
+  "required_fields": [
+    "ElementID",
+    "Category",
+    "Family",
+    "Type",
+    "Level",
+    "FireRating",
+    "AssetID",
+    "Material"
+  ],
+  "valid_levels": ["L00", "L01", "L02", "L03", "RF"],
+  "valid_fire_ratings": ["1HR", "2HR", "4HR"],
+  "categories": {
+    "Door": {
+      "valid_fire_ratings": ["1HR", "2HR", "90MIN"]
+    },
+    "Wall": {
+      "valid_fire_ratings": ["1HR", "2HR", "4HR"]
+    },
+    "Column": {},
+    "Slab": {},
+    "Roof": {},
+    "Window": {},
+    "Equipment": {
+      "required_fields": ["PowerRating"]
+    },
+    "CurtainWall": {
+      "required_fields": ["SystemID"]
+    }
+  },
+  "id_patterns": {
+    "ElementID": "^[A-Z]{2,6}-\\d{5}$",
+    "AssetID": "^AST-\\d{6}$"
+  },
+  "severities": {
+    "required_field_missing": "Critical",
+    "category_field_missing": "Critical",
+    "duplicate_element_id": "Critical",
+    "duplicate_asset_id": "Warning",
+    "invalid_fire_rating": "Critical",
+    "invalid_level": "Warning",
+    "unknown_category": "Info",
+    "element_id_pattern": "Warning",
+    "asset_id_pattern": "Info"
+  }
+}

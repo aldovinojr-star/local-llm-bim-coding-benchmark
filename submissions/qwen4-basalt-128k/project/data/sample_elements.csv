@@ -1,0 +1,17 @@
+ElementID,Category,Family,Type,Level,FireRating,AssetID,Material,PowerRating,SystemID
+DOOR-00001,Door,Single-Leaf,D-01,L01,90MIN,AST-000001,Steel,,
+DOOR-00002,Door,Double-Leaf,D-02,L01,90MIN,AST-000002,Steel,,
+WALL-00001,Wall,Core Wall,CW-200,L01,2HR,AST-000003,Concrete,,
+WALL-00002,Wall,Partition,P-100,L02,1HR,AST-000004,Gypsum,,
+WALL-00003,Wall,Facade,F-300,L02,6HR,AST-000005,Concrete,,
+DOOR-00003,Door,Sliding,S-01,L99,4HR,AST-000006,Aluminum,,
+COLUMN-00001,Column,Structural,C-01,L00,,AST-000007,Concrete,,
+DOOR-00001,Door,Single-Leaf,D-09,L03,90MIN,AST-000008,Steel,,
+BEAM-00001,Beam,Steel Beam,B-01,L01,2HR,AST-000009,Steel,,
+EQUIP-00001,Equipment,AHU,AHU-1,RF,1HR,AST-000010,Metal,,
+EQUIP-00002,Equipment,Pump,P-2,RF,1HR,AST-000010,Metal,15.5,
+SLAB-00001,Slab,Floor Slab,FS-1,L01,2HR,AST-000012,Concrete,,
+SLAB-00002,Slab,Roof Slab,RS-1,RF,4HR, ,Concrete,,
+CWAL-00001,CurtainWall,Unitized,U-1,L02,1HR,AST-000014,Aluminum,,SYS-A
+door-99,Door,Single-Leaf,D-03,Level 9,2HR,AST-000015,null,,
+WIN-00001,Window,Fixed,W-1,L03,1HR,AST-999,Wood,,

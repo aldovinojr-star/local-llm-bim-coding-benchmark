@@ -1,0 +1,62 @@
+[
+  {
+    "ElementID": "J-001",
+    "Category": "Doors",
+    "Family": "Wooden Single Doors",
+    "Type": "Fire Door 60",
+    "Level": "L01",
+    "FireRating": "60 min",
+    "AssetID": "JA-001",
+    "Material": "Pine"
+  },
+  {
+    "ElementID": "J-002",
+    "Category": "Floors",
+    "Family": "Concrete Floor",
+    "Type": "Slab",
+    "Level": 1,
+    "FireRating": null,
+    "AssetID": "JA-002",
+    "Material": "Concrete"
+  },
+  {
+    "ElementID": "J-003",
+    "Category": "Walls",
+    "Family": "Basic Wall",
+    "Type": "Interior Partition",
+    "Level": "L02",
+    "FireRating": "EI 90",
+    "AssetID": "JA-003",
+    "Material": "Drywall"
+  },
+  {
+    "ElementID": "J-004",
+    "Category": "Doors",
+    "Family": "Wooden Single Doors",
+    "Type": "Fire Door",
+    "Level": "L99",
+    "FireRating": "not-a-rating",
+    "AssetID": "JA-004",
+    "Material": "Pine"
+  },
+  {
+    "ElementID": "J-005",
+    "Category": "Windows",
+    "Family": "Curtain Wall",
+    "Type": "  ",
+    "Level": "L01",
+    "FireRating": "",
+    "AssetID": "JA-005",
+    "Material": "Glass"
+  },
+  {
+    "ElementID": "J-006",
+    "Category": "Columns",
+    "Family": "Structural Column",
+    "Type": "Rectangular Column",
+    "Level": "L03",
+    "FireRating": null,
+    "AssetID": "JA-006",
+    "Material": "Steel"
+  }
+]

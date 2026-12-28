@@ -1,0 +1,117 @@
+{
+  "required_fields": [
+    "ElementID",
+    "Category",
+    "Family",
+    "Type",
+    "Level",
+    "FireRating",
+    "AssetID",
+    "Material"
+  ],
+  "global": {
+    "allowed_levels": ["Ground", "L01", "L02", "L03", "L04", "L05", "Roof"],
+    "valid_fire_ratings": [
+      "30 min",
+      "45 min",
+      "60 min",
+      "90 min",
+      "120 min",
+      "1 hr",
+      "2 hr",
+      "EI 30",
+      "EI 45",
+      "EI 60",
+      "EI 90",
+      "EI 120",
+      "R 30",
+      "R 45",
+      "R 60",
+      "R 90",
+      "R 120",
+      "NR"
+    ]
+  },
+  "categories": {
+    "Doors": {
+      "required_fields": ["FireRating", "Material"],
+      "fire_rating_required": true,
+      "allowed_levels": ["Ground", "L01", "L02", "L03", "L04", "L05", "Roof"],
+      "valid_fire_ratings": [
+        "30 min",
+        "45 min",
+        "60 min",
+        "90 min",
+        "120 min",
+        "1 hr",
+        "2 hr",
+        "EI 30",
+        "EI 45",
+        "EI 60",
+        "EI 90",
+        "EI 120",
+        "R 30",
+        "R 45",
+        "R 60",
+        "R 90",
+        "R 120",
+        "NR"
+      ]
+    },
+    "Walls": {
+      "required_fields": ["FireRating", "Material"],
+      "fire_rating_required": true,
+      "allowed_levels": ["Ground", "L01", "L02", "L03", "L04", "L05", "Roof"],
+      "valid_fire_ratings": [
+        "30 min",
+        "45 min",
+        "60 min",
+        "90 min",
+        "120 min",
+        "1 hr",
+        "2 hr",
+        "EI 30",
+        "EI 45",
+        "EI 60",
+        "EI 90",
+        "EI 120",
+        "R 30",
+        "R 45",
+        "R 60",
+        "R 90",
+        "R 120",
+        "NR"
+      ]
+    },
+    "Floors": {
+      "required_fields": ["Material"],
+      "fire_rating_required": false,
+      "allowed_levels": ["Ground", "L01", "L02", "L03", "L04", "L05", "Roof"]
+    },
+    "Columns": {
+      "required_fields": ["Material"],
+      "fire_rating_required": false,
+      "allowed_levels": ["Ground", "L01", "L02", "L03", "L04", "L05", "Roof"]
+    },
+    "Beams": {
+      "required_fields": ["Material"],
+      "fire_rating_required": false,
+      "allowed_levels": ["Ground", "L01", "L02", "L03", "L04", "L05", "Roof"]
+    },
+    "Windows": {
+      "required_fields": ["Material"],
+      "fire_rating_required": false,
+      "allowed_levels": ["Ground", "L01", "L02", "L03", "L04", "L05", "Roof"]
+    },
+    "Plumbing Fixtures": {
+      "required_fields": ["Material"],
+      "fire_rating_required": false,
+      "allowed_levels": ["Ground", "L01", "L02", "L03", "L04", "L05", "Roof"]
+    },
+    "Electrical Fixtures": {
+      "required_fields": ["Material"],
+      "fire_rating_required": false,
+      "allowed_levels": ["Ground", "L01", "L02", "L03", "L04", "L05", "Roof"]
+    }
+  }
+}
